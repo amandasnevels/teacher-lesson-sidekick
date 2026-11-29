@@ -138,3 +138,24 @@ body {
 .info-card li { margin-top: .4rem; line-height: 1.55; }
 .info-card a { font-weight: 700; text-decoration: underline; }
 .info-card footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .875rem; color: var(--ink-soft); }
+
+/* Empty workspace: gentle nudge toward the + Add button. */
+@keyframes add-hint-nudge {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(4px, -4px); }
+}
+.add-hint-arrow { animation: add-hint-nudge 1.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .add-hint-arrow { animation: none; } }
+
+/* Pop-ups the teacher expanded: fill the screen. */
+@media (min-width: 640px) {
+  .modal-panel.modal-expanded { width: calc(100vw - 2rem); height: calc(100dvh - 2rem); max-height: none; }
+}
+.modal-panel.modal-expanded { height: 100dvh; }
+
+/* Quick Fact Game: brief green (correct) / red (point lost) flash on the question card. */
+@keyframes quiz-pulse { 0% { transform: scale(1); } 30% { transform: scale(1.02); } 100% { transform: scale(1); } }
+@keyframes quiz-shake { 0%, 100% { transform: translateX(0); } 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+.quiz-flash-right { background: #c9f2d9; box-shadow: inset 0 0 0 4px #1d7f4f; animation: quiz-pulse 0.5s ease-out; }
+.quiz-flash-wrong { background: #fbd5d5; box-shadow: inset 0 0 0 4px #d93036; animation: quiz-shake 0.45s ease-in-out; }
+@media (prefers-reduced-motion: reduce) { .quiz-flash-right, .quiz-flash-wrong { animation: none; } }

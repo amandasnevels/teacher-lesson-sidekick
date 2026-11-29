@@ -276,3 +276,59 @@ export function drawQuestion(
   const pick = shuffle(pool)[0];
   return { question: pick, used: [...used, pick.id] };
 }
+
+/* ------------------------------------------------------------------ multiple choice */
+
+const NUM = /^(x = )?(-?\d+(?:\.\d+)?)(.*)$/;
+
+/** Three wrong answers that look like the right one: nearby numbers, or other answers of the same kind. */
+function distractors(question: QuizQuestion, grade: GradeBand, custom: { q: string; a: string }[], rand: (n: number) => number): string[] {
+  const correct = question.a.trim();
+  const out = new Set<string>();
+  const m = correct.match(NUM);
+  if (m) {
+    const [, prefix = "", numStr, suffix] = m;
+    const n = Number(numStr);
+    const decimals = numStr.includes(".") ? numStr.split(".")[1].length : 0;
+    const spread = Math.max(3, Math.ceil(Math.abs(n) * 0.25));
+    for (let tries = 0; out.size < 3 && tries < 60; tries++) {
+      const delta = (rand(spread) + 1) * (rand(2) ? 1 : -1);
+      let v = n + delta;
+      if (n >= 0 && v < 0) v = n + Math.abs(delta) + 1; // don't offer negatives when the answer isn't one
+      const s = `${prefix}${decimals ? v.toFixed(decimals) : v}${suffix}`;
+      if (s !== correct) out.add(s);
+    }
+    return [...out];
+  }
+  let pool: string[];
+  if (question.subject === "custom") pool = custom.map((c) => c.a.trim());
+  else if (question.subject === "math") pool = [];
+  else {
+    // Same subject first (same grade, then any grade), so the choices are believable.
+    const subj = question.subject;
+    pool = [...staticQuestions(subj, grade), ...GRADE_BANDS.flatMap((g) => (g.value === grade ? [] : staticQuestions(subj, g.value)))].map((x) => x.a);
+  }
+  const notNumbers = pool.filter((a) => a && a !== correct && !NUM.test(a) && a.toLowerCase() !== correct.toLowerCase());
+  const sameGradeFirst = [...shuffle(notNumbers.slice(0, 12)), ...shuffle(notNumbers.slice(12))];
+  for (const a of sameGradeFirst) {
+    if (out.size >= 3) break;
+    out.add(a);
+  }
+  return [...out];
+}
+
+/**
+ * Answer choices for multiple-choice play: the right answer plus up to three believable wrong
+ * ones, shuffled. Returns fewer than 2 choices only when there's nothing sensible to offer
+ * (e.g. a single custom question), and the widget then falls back to Reveal.
+ */
+export function choicesFor(
+  question: QuizQuestion,
+  grade: GradeBand,
+  custom: { q: string; a: string }[] = [],
+  rand: (n: number) => number = randomInt,
+): string[] {
+  const wrong = distractors(question, grade, custom, rand);
+  if (!wrong.length) return [question.a];
+  return shuffle([question.a.trim(), ...wrong]);
+}

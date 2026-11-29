@@ -120,7 +120,12 @@ export function WorkspaceChooser({ mode }: { mode: "welcome" | "switch" }) {
                     </h2>
                   </div>
                   <p className="mb-2 text-sm text-ink-soft">{p.description}</p>
-                  <ul className="mb-3 flex flex-wrap gap-1" aria-label={`Widgets in ${p.name}`}>
+                  {p.widgets.length === 0 && (
+                    <p className="mb-3 rounded-full px-2 py-0.5 text-xs font-bold" style={{ background: a.bg, color: "#2a2f3a" }}>
+                      ➕ Starts empty: you choose the tools
+                    </p>
+                  )}
+                  <ul className={cx("mb-3 flex flex-wrap gap-1", p.widgets.length === 0 && "hidden")} aria-label={`Widgets in ${p.name}`}>
                     {p.widgets.map((w, i) => (
                       <li key={i} className="rounded-full px-2 py-0.5 text-xs font-bold" style={{ background: a.bg, color: "#2a2f3a" }}>
                         {DEFINITIONS[w.type].emoji} {w.title ?? (w.config?.stations ? "Station Timer" : DEFINITIONS[w.type].name)}

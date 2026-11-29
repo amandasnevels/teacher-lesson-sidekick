@@ -16,7 +16,7 @@ import {
   type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
-import { X } from "lucide-react";
+import { Maximize2, Minimize2, X } from "lucide-react";
 
 export function cx(...c: (string | false | null | undefined)[]) {
   return c.filter(Boolean).join(" ");
@@ -182,6 +182,7 @@ export function Modal({
   wide,
   labelledBy,
   panelStyle,
+  expandable,
 }: {
   open: boolean;
   onClose: () => void;
@@ -193,8 +194,11 @@ export function Modal({
   labelledBy?: string;
   /** e.g. a widget's accent colors, since pop-ups render outside the widget. */
   panelStyle?: React.CSSProperties;
+  /** Show a button that grows the pop-up to fill the screen (and back). */
+  expandable?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
+  const [expanded, setExpanded] = useState(false);
   const titleId = useId();
   const onCloseRef = useRef(onClose);
   onCloseRef.current = onClose;
@@ -248,13 +252,19 @@ export function Modal({
         style={panelStyle}
         className={cx(
           "modal-panel pop-in mx-auto mt-auto flex w-full flex-col overflow-hidden rounded-t-3xl bg-card text-ink shadow-2xl sm:my-auto sm:rounded-3xl",
-          wide === "xl" ? "sm:max-w-5xl" : wide ? "sm:max-w-2xl" : "sm:max-w-lg",
+          expanded ? "modal-expanded sm:max-w-none" : wide === "xl" ? "sm:max-w-5xl" : wide ? "sm:max-w-2xl" : "sm:max-w-lg",
         )}
+        data-expanded={expanded || undefined}
       >
         <div className="flex items-center gap-2 border-b border-line px-4 py-3">
           <h2 id={titleId} className="min-w-0 flex-1 truncate text-lg font-extrabold">
             {title}
           </h2>
+          {expandable && (
+            <IconButton label={expanded ? "Make smaller" : "Expand to full screen"} onClick={() => setExpanded(!expanded)}>
+              {expanded ? <Minimize2 size={18} /> : <Maximize2 size={18} />}
+            </IconButton>
+          )}
           <IconButton label="Close" onClick={onClose}>
             <X size={20} />
           </IconButton>

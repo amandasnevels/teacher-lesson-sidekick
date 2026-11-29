@@ -5,7 +5,8 @@
  *    workspace ("Customize for This Class"): a hidden workspace with `baseId` + `classId`.
  *  - Leaving a workspace pauses its running timers (they are never restarted automatically).
  *  - Each workspace keeps its own Quick Dock.
- *  - CHAMPS is required in every workspace; Voice Level in every workspace except Whole Group.
+ *  - Expectations (champs) is required in every preset-based workspace; Voice Level in all of those
+ *    except Whole Group. Custom / blank workspaces have no required widgets.
  *
  * Everything here is a pure function of the persisted state, so it is easy to test.
  */
@@ -45,6 +46,8 @@ export function effectiveId(s: Pick<PersistedState, "workspaces">, sharedId: str
 /* ------------------------------------------------------------------ required widgets */
 
 export function requiredTypes(ws: Workspace): WidgetType[] {
+  // Custom and blank workspaces start empty: the teacher picks every tool.
+  if (ws.kind === "custom") return [];
   return ws.kind === "wholeGroup" ? ["champs"] : ["champs", "voice"];
 }
 

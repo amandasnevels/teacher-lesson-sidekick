@@ -100,6 +100,71 @@ function applause(c: AudioContext, t: number) {
 
 const PLAYERS: Record<SoundId, (c: AudioContext, t: number) => void> = { bell, chime, ding, attention, applause };
 
+/** A brass-like note: sawtooth through a soft low-pass filter, with a little vibrato. */
+function brass(c: AudioContext, freq: number, start: number, dur: number, peak = 0.22, endFreq?: number) {
+  const osc = c.createOscillator();
+  const lfo = c.createOscillator();
+  const lfoGain = c.createGain();
+  const filter = c.createBiquadFilter();
+  const g = c.createGain();
+  osc.type = "sawtooth";
+  osc.frequency.setValueAtTime(freq, start);
+  if (endFreq) osc.frequency.exponentialRampToValueAtTime(endFreq, start + dur);
+  lfo.frequency.value = 5.5;
+  lfoGain.gain.value = freq * 0.012;
+  lfo.connect(lfoGain).connect(osc.frequency);
+  filter.type = "lowpass";
+  filter.frequency.setValueAtTime(1400, start);
+  filter.Q.value = 1.2;
+  g.gain.setValueAtTime(0.0001, start);
+  g.gain.exponentialRampToValueAtTime(peak, start + 0.04);
+  g.gain.setValueAtTime(peak * 0.85, start + Math.max(0.05, dur - 0.08));
+  g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+  osc.connect(filter).connect(g).connect(master!);
+  osc.start(start);
+  lfo.start(start);
+  osc.stop(start + dur + 0.05);
+  lfo.stop(start + dur + 0.05);
+  track(osc);
+  track(lfo);
+}
+
+/** Trumpet "ta-da-da-DAAA!" for a correct answer. */
+function fanfare(c: AudioContext, t: number) {
+  const notes: [number, number, number][] = [
+    [392.0, 0, 0.13], // G4
+    [392.0, 0.15, 0.13],
+    [392.0, 0.3, 0.13],
+    [523.25, 0.45, 0.75], // C5, held
+  ];
+  for (const [f, at, d] of notes) {
+    brass(c, f, t + at, d);
+    brass(c, f * 1.5, t + at, d, 0.08); // a fifth above makes it sound like a section
+  }
+}
+
+/** Sad trombone "wah-wah-wah-waaah" for a point lost. */
+function lose(c: AudioContext, t: number) {
+  const notes: [number, number, number, number?][] = [
+    [311.13, 0, 0.32],
+    [293.66, 0.36, 0.32],
+    [277.18, 0.72, 0.32],
+    [261.63, 1.08, 0.9, 246.94],
+  ];
+  for (const [f, at, d, end] of notes) brass(c, f / 2, t + at, d, 0.26, end ? end / 2 : undefined);
+}
+
+const EFFECTS = { fanfare, lose };
+
+/** Game effects that aren't on the soundboard: "fanfare" (correct) and "lose" (point lost). */
+export function playEffect(id: keyof typeof EFFECTS): boolean {
+  if (settings.muted) return false;
+  const c = getCtx();
+  if (!c || !master) return false;
+  EFFECTS[id](c, c.currentTime + 0.02);
+  return true;
+}
+
 /** Plays a sound. Returns false when audio is unavailable or muted. */
 export function playSound(id: SoundId): boolean {
   if (settings.muted) return false;
@@ -128,12 +193,24 @@ export function isSoundId(v: unknown): v is SoundId {
  * Read text aloud with the browser's built-in voice (no network). Respects mute and volume.
  * Returns false when speech isn't available or sound is muted.
  */
-export function speak(text: string): boolean {
+export function speak(text: string, onEnd?: () => void): boolean {
   if (settings.muted || typeof window === "undefined" || !("speechSynthesis" in window)) return false;
   try {
     const u = new SpeechSynthesisUtterance(text);
     u.volume = settings.volume;
     u.rate = 0.95;
+    if (onEnd) {
+      // onend can be skipped by some voices; a safety timer makes sure the game moves on.
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        onEnd();
+      };
+      u.onend = finish;
+      u.onerror = finish;
+      setTimeout(finish, 1500 + text.length * 90);
+    }
     window.speechSynthesis.cancel();
     window.speechSynthesis.speak(u);
     return true;

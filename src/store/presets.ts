@@ -175,8 +175,8 @@ export const WORKSPACE_PRESETS: WorkspacePreset[] = [
     kind: "custom",
     name: "Custom Workspace",
     emoji: "✨",
-    description: "Start with just Expectations and Voice Level, then add your own tools.",
-    widgets: [at(0, 0, champs("wholeGroup")), at(1, 0, { type: "voice", w: 2 })],
+    description: "Start with a blank workspace and add only the tools you want.",
+    widgets: [],
   },
 ];
 

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { FACT_LEVELS, generateFact, nextFact, type FactOp } from "./mathFacts";
-import { GRADE_BANDS, drawQuestion, mathQuestion, staticQuestions } from "./quizBank";
+import { GRADE_BANDS, choicesFor, drawQuestion, mathQuestion, staticQuestions } from "./quizBank";
 
 /** Evaluate a generated prompt independently of the generator. */
 function evalPrompt(prompt: string, answer: number): number {
@@ -97,5 +97,30 @@ describe("Quick Fact Game bank", () => {
     const d = drawQuestion("3-5", "custom", [], custom);
     expect(d.question?.a).toBe("Sacramento");
     expect(drawQuestion("3-5", "custom", d.used, custom).question).toBeNull(); // blank one is skipped
+  });
+});
+
+describe("multiple-choice answers", () => {
+  it("always include the right answer once, with distinct wrong answers, for every bank question and math", () => {
+    for (const g of GRADE_BANDS) {
+      for (const subj of ["science", "social", "ela"] as const) {
+        for (const q of staticQuestions(subj, g.value)) {
+          const c = choicesFor(q, g.value);
+          expect(c.filter((x) => x === q.a)).toHaveLength(1);
+          expect(new Set(c).size).toBe(c.length);
+          expect(c.length).toBe(4);
+        }
+      }
+      for (let i = 0; i < 50; i++) {
+        const q = mathQuestion(g.value);
+        const c = choicesFor(q, g.value);
+        expect(c.filter((x) => x === q.a)).toHaveLength(1);
+        expect(new Set(c).size).toBe(4);
+      }
+    }
+  });
+  it("custom questions use the other custom answers; a lone question has no choices", () => {
+    const custom = [{ q: "Capital of Texas?", a: "Austin" }, { q: "2+2", a: "4" }];
+    expect(choicesFor({ id: "c1", q: "Capital of Texas?", a: "Austin", subject: "custom" }, "3-5", [custom[0]])).toEqual(["Austin"]);
   });
 });

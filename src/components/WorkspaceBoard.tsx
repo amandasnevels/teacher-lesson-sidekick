@@ -151,13 +151,27 @@ export function WorkspaceBoard() {
 
   if (ids.length === 0) {
     return (
-      <div className="mx-auto max-w-sm pt-6" ref={gridRef}>
-        <EmptyState emoji="✨" title="This workspace is empty">
-          <p className="text-sm text-ink-soft">Add the tools you need for this part of your day.</p>
-          <Button variant="primary" onClick={() => useSidekick.getState().openLibrary("new")}>
-            Add a widget
-          </Button>
-        </EmptyState>
+      <div ref={gridRef} data-testid="empty-workspace">
+        {/* Points up at the + Add button in the top-right of the header. */}
+        <div className="flex justify-end pr-2 sm:pr-10" aria-hidden data-testid="add-hint">
+          <div className="flex items-start gap-1 text-brand">
+            <p className="mt-9 max-w-[13rem] text-right text-sm font-extrabold leading-snug sm:text-base">
+              Click <span className="rounded-lg bg-brand px-1.5 py-0.5 text-brand-ink">+ Add</span> up here to add your first widget
+            </p>
+            <svg width="70" height="70" viewBox="0 0 70 70" className="add-hint-arrow shrink-0" fill="none">
+              <path d="M8 62 C 20 30, 34 18, 58 10" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
+              <path d="M44 6 L 60 9 L 54 24" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </div>
+        </div>
+        <div className="mx-auto max-w-sm pt-4">
+          <EmptyState emoji="✨" title="This workspace is empty">
+            <p className="text-sm text-ink-soft">Add only the tools you need: timers, expectations, name picker, hall pass and more.</p>
+            <Button variant="primary" onClick={() => useSidekick.getState().openLibrary("new")}>
+              Add a widget
+            </Button>
+          </EmptyState>
+        </div>
       </div>
     );
   }

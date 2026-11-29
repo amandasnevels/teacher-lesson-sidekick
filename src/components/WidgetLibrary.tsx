@@ -39,7 +39,7 @@ export function WidgetLibrary() {
   };
 
   return (
-    <Modal open={open} onClose={close} title="Widget Library" wide footer={<Button variant="primary" onClick={close}>Close</Button>}>
+    <Modal open={open} onClose={close} title="Widget Library" wide expandable footer={<Button variant="primary" onClick={close}>Close</Button>}>
       {confirmEl}
       <div className="space-y-3">
         <label className="relative block">
@@ -63,7 +63,7 @@ export function WidgetLibrary() {
             {!q && recent.length > 0 && cat === "All" && (
               <div>
                 <p className="mb-1 text-xs font-bold uppercase text-ink-soft">Recently used</p>
-                <div className="no-scrollbar flex gap-1.5 overflow-x-auto">
+                <div className="flex flex-wrap gap-1.5">
                   {recent.map((t) => (
                     <button key={t} type="button" onClick={() => addNew(t)} className="flex min-h-10 shrink-0 items-center gap-1 rounded-full bg-black/5 px-3 text-sm font-bold hover:bg-black/10 dark:bg-white/10">
                       {DEFINITIONS[t].emoji} {DEFINITIONS[t].name}
@@ -72,7 +72,7 @@ export function WidgetLibrary() {
                 </div>
               </div>
             )}
-            <div className="no-scrollbar flex gap-1 overflow-x-auto" role="group" aria-label="Categories">
+            <div className="flex flex-wrap gap-1" role="group" aria-label="Categories">
               {(["All", ...CATEGORIES] as const).map((c) => (
                 <button key={c} type="button" aria-pressed={cat === c} onClick={() => setCat(c)} className={cx("min-h-9 shrink-0 rounded-full px-3 text-sm font-bold", cat === c ? "bg-brand text-brand-ink" : "bg-black/5 dark:bg-white/10")}>
                   {c}

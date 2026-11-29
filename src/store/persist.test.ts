@@ -114,12 +114,12 @@ describe("eight presets", () => {
       expect(s.classes).toEqual([]);
       expect(s.workspaces).toHaveLength(1);
       const types = s.workspaces[0].widgetIds.map((id) => s.widgets[id].type);
-      expect(types.filter((t) => t === "champs")).toHaveLength(1);
-      expect(types.filter((t) => t === "voice")).toHaveLength(p.kind === "wholeGroup" ? 0 : 1);
+      expect(types.filter((t) => t === "champs")).toHaveLength(p.kind === "custom" ? 0 : 1);
+      expect(types.filter((t) => t === "voice")).toHaveLength(p.kind === "wholeGroup" || p.kind === "custom" ? 0 : 1);
       // Exactly the preset's widgets (required ones were already listed), with its widths and layout.
       expect([...types].sort()).toEqual(p.widgets.map((w) => w.type).sort());
       const ws = s.workspaces[0];
-      expect(ws.layouts?.["7"]).toHaveLength(p.widgets.length);
+      if (p.widgets.length) expect(ws.layouts?.["7"]).toHaveLength(p.widgets.length);
       for (const seed of p.widgets) {
         const inst = ws.widgetIds.map((id) => s.widgets[id]).find((w) => w.type === seed.type && (w.title ?? null) === (seed.title ?? null))!;
         expect(inst.w ?? null).toBe(seed.w ?? null);

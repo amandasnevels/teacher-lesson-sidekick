@@ -9,19 +9,19 @@ beforeEach(() => resetStore());
 const typesIn = (wsId: string) => S().workspaces.find((w) => w.id === wsId)!.widgetIds.map((id) => S().widgets[id].type);
 
 describe("teaching workspaces", () => {
-  it("templates only use widgets that exist, always with CHAMPS; Voice Level everywhere but Whole Group", () => {
+  it("templates only use widgets that exist, Expectations in every preset but Custom; Voice Level too except Whole Group", () => {
     for (const t of WORKSPACE_TEMPLATES) {
       for (const w of t.widgets) expect(DEFINITIONS[w.type]).toBeDefined();
       const id = S().createWorkspace({ mode: "template", kind: t.kind, name: t.name });
       const types = typesIn(id);
-      expect(types.filter((x) => x === "champs")).toHaveLength(1);
-      expect(types.filter((x) => x === "voice")).toHaveLength(t.kind === "wholeGroup" ? 0 : 1);
+      expect(types.filter((x) => x === "champs")).toHaveLength(t.kind === "custom" ? 0 : 1);
+      expect(types.filter((x) => x === "voice")).toHaveLength(t.kind === "wholeGroup" || t.kind === "custom" ? 0 : 1);
     }
   });
 
-  it("blank workspaces get just CHAMPS + Voice Level; duplicates copy widgets but not running state", () => {
+  it("blank workspaces start empty; duplicates copy widgets but not running state", () => {
     const blank = S().createWorkspace({ mode: "blank", name: "Blank" });
-    expect(typesIn(blank).sort()).toEqual(["champs", "voice"]);
+    expect(typesIn(blank)).toEqual([]);
     S().setActiveWorkspace("ws1");
     const t = startTimerFor(60);
     const dup = S().createWorkspace({ mode: "duplicate", fromId: "ws1", name: "Copy" });
