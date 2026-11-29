@@ -60,7 +60,22 @@ export type ThemeId =
 export type DockPosition = "top" | "bottom" | "left" | "right";
 export type NavStyle = "compact" | "tabs";
 
-export type SoundId = "bell" | "chime" | "ding" | "applause" | "attention";
+export type SoundId =
+  | "bell"
+  | "chime"
+  | "ding"
+  | "applause"
+  | "attention"
+  | "fanfare"
+  | "sadTrombone"
+  | "drumroll"
+  | "whistle"
+  | "buzzer"
+  | "magic"
+  | "xylophone"
+  | "gong"
+  | "countdown"
+  | "doorbell";
 
 export type VoiceLevel = "silent" | "whisper" | "partner" | "table" | "presentation";
 

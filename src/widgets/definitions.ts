@@ -201,13 +201,19 @@ export const DEFINITIONS: Record<WidgetType, WidgetDefinition> = {
     type: "soundboard",
     name: "Soundboard",
     emoji: "🔔",
-    description: "Bell, chime, applause and attention signals.",
+    description: "15 classroom sounds plus your own uploads and recordings. Remove and rearrange any of them.",
     category: "Management",
-    keywords: ["sound", "bell", "chime", "applause", "attention", "audio"],
+    keywords: ["sound", "bell", "chime", "applause", "attention", "audio", "trumpet", "drumroll", "whistle", "buzzer", "gong", "record", "upload"],
     defaultColor: "sky",
     defaultSize: "S",
     usesRoster: false,
     defaultConfig: () => ({ favorites: ["bell"] }),
+    // Recorded and uploaded clips stay on this device; they are never saved to an account or pack.
+    favoriteConfig: (c) => ({
+      ...c,
+      custom: [],
+      order: Array.isArray(c.order) ? (c.order as string[]).filter((k) => k.startsWith("sound:")) : c.order,
+    }),
   },
   voice: {
     type: "voice",

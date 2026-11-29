@@ -22,7 +22,9 @@ export default function Privacy() {
       <h2>Microphone</h2>
       <p>
         The Voice Level widget can use the microphone, only after the teacher turns it on and the device asks for permission. Sound is measured
-        on the device to show a noise level. Audio is never recorded, stored or sent anywhere.
+        on the device to show a noise level; that audio is never recorded, stored or sent anywhere. A teacher can also choose to record a short
+        sound clip for the Soundboard by tapping Record. That clip is saved only in the Soundboard on the teacher&rsquo;s own device. It is never
+        uploaded, never saved to an account, and the microphone turns off as soon as recording stops.
       </p>
 
       <h2>Pictures you upload</h2>
