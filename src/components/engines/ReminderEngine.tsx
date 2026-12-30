@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import { useSidekick } from "@/store/store";
 import { playSound, speak } from "@/lib/audio";
 import { dayKey, minutesNow, parseHM } from "@/lib/time";
-import { dueScheduleEvents, endMessage, reminderDue, sortedPeriods, type Period, type ReminderItem } from "@/lib/schedule";
+import { dueScheduleEvents, endMessage, reminderDue, sortedPeriods, todaysSchedule, type Period, type ReminderItem, type ScheduleCalendar } from "@/lib/schedule";
 import type { SoundId } from "@/lib/types";
 
 /** Fires private teacher reminders and schedule transition warnings. */
@@ -12,7 +12,7 @@ export function checkReminders(now = new Date()) {
   const today = dayKey(now);
   const allPeriods: Period[] = Object.values(s.widgets)
     .filter((w) => w.type === "schedule" && !w.removedAt)
-    .flatMap((w) => (w.config.periods as Period[]) ?? []);
+    .flatMap((w) => todaysSchedule(w.config as unknown as ScheduleCalendar, today).periods);
 
   // Several schedule widgets (e.g. in different workspaces) can list the same period: act once.
   const handled = new Set<string>();
@@ -37,7 +37,7 @@ export function checkReminders(now = new Date()) {
       const nowMin = minutesNow(now);
       const sess = (s.sessions[w.id] as { fired?: string[] } | undefined) ?? {};
       const fired = (sess.fired ?? []).filter((k) => k.startsWith(today));
-      for (const p of sortedPeriods((w.config.periods as Period[]) ?? [])) {
+      for (const p of sortedPeriods(todaysSchedule(w.config as unknown as ScheduleCalendar, today).periods)) {
         const end = parseHM(p.end)!;
         const key = `${today}:${p.id}:end`;
         if (fired.includes(key)) continue;
@@ -57,7 +57,7 @@ function runPeriodEvents(widgetId: string, config: Record<string, unknown>, toda
   const s = useSidekick.getState();
   const sess = (s.sessions[widgetId] as { fired?: string[]; events?: string[] } | undefined) ?? {};
   const fired = (sess.events ?? []).filter((k) => k.startsWith(today));
-  const due = dueScheduleEvents((config.periods as Period[]) ?? [], minutesNow(now), today, fired);
+  const due = dueScheduleEvents(todaysSchedule(config as unknown as ScheduleCalendar, today).periods, minutesNow(now), today, fired);
   if (!due.length) return;
   for (const ev of due) {
     fired.push(ev.key);

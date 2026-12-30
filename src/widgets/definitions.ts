@@ -7,6 +7,7 @@ import type { WidgetColorKey } from "@/lib/colors";
 import { uid } from "@/lib/ids";
 import { defaultChampsConfig } from "./champs/presets";
 
+
 export type WidgetCategory = "Essentials" | "Students" | "Randomizers" | "Learning" | "Management" | "Rewards" | "Schedule";
 
 export interface WidgetDefinition {
@@ -23,6 +24,33 @@ export interface WidgetDefinition {
   /** Strip content that should not travel with a Favorite (e.g. note text). */
   favoriteConfig?: (config: Record<string, unknown>) => Record<string, unknown>;
 }
+
+export const DEFAULT_JOBS: [string, string][] = [
+  ["🚶", "Line Leader"],
+  ["🚪", "Door Holder"],
+  ["📄", "Paper Passer"],
+  ["🧽", "Board Cleaner"],
+  ["💻", "Tech Helper"],
+  ["📚", "Librarian"],
+  ["🪴", "Plant Helper"],
+  ["✉️", "Messenger"],
+];
+
+export const DEFAULT_PACKUP: [string, string][] = [
+  ["🧹", "Clean up your area"],
+  ["📚", "Materials put away"],
+  ["🎒", "Backpack packed"],
+  ["📝", "Planner out"],
+  ["🪑", "Chair pushed in"],
+];
+
+export const DEFAULT_FLOW: [string, number][] = [
+  ["Warm-up", 5],
+  ["Mini-lesson", 15],
+  ["Guided practice", 10],
+  ["Independent work", 15],
+  ["Exit ticket", 5],
+];
 
 const opt = (labels: string[]) => labels.map((label) => ({ id: uid("opt"), label }));
 
@@ -337,6 +365,81 @@ export const DEFINITIONS: Record<WidgetType, WidgetDefinition> = {
       endText: "{period} is over. Please clean up and get ready for the next class.",
     }),
   },
+  countdown: {
+    type: "countdown",
+    name: "Countdown",
+    emoji: "📆",
+    description: "Days until tests, breaks and special events, in school days or calendar days.",
+    category: "Schedule",
+    keywords: ["countdown", "days until", "test", "staar", "break", "holiday", "event", "calendar"],
+    defaultColor: "purple",
+    defaultSize: "S",
+    usesRoster: false,
+    defaultConfig: () => ({ events: [], schoolDays: false }),
+  },
+  lessonflow: {
+    type: "lessonflow",
+    name: "Lesson Flow",
+    emoji: "🧭",
+    description: "Today's agenda with a time for each step. It moves to the next step on its own.",
+    category: "Schedule",
+    keywords: ["agenda", "lesson plan", "steps", "plan", "flow", "timer", "today"],
+    defaultColor: "indigo",
+    defaultSize: "M",
+    usesRoster: false,
+    defaultConfig: () => ({ steps: DEFAULT_FLOW.map(([title, minutes]) => ({ id: uid("fs"), title, minutes })), autoAdvance: true, announce: false }),
+  },
+  jobs: {
+    type: "jobs",
+    name: "Class Jobs",
+    emoji: "🧑‍🔧",
+    description: "A job chart that rotates through your class by hand, every school day or every Monday.",
+    category: "Students",
+    keywords: ["jobs", "helpers", "line leader", "classroom jobs", "rotation", "responsibilities"],
+    defaultColor: "teal",
+    defaultSize: "M",
+    usesRoster: true,
+    defaultConfig: () => ({ jobs: DEFAULT_JOBS.map(([emoji, name]) => ({ id: uid("job"), emoji, name })), rotate: "weekly", byClass: {} }),
+    favoriteConfig: (c) => ({ ...c, byClass: {} }),
+  },
+  exitticket: {
+    type: "exitticket",
+    name: "Exit Ticket",
+    emoji: "🎟️",
+    description: "One quick check on the way out: students tap how well they understood.",
+    category: "Learning",
+    keywords: ["exit ticket", "check for understanding", "formative", "assessment", "fist to five", "reflection"],
+    defaultColor: "red",
+    defaultSize: "M",
+    usesRoster: false,
+    defaultConfig: () => ({ question: "How well do you understand today's lesson?", scale: "four", checkOff: false, hideResults: false }),
+  },
+  packup: {
+    type: "packup",
+    name: "Pack-Up Check",
+    emoji: "🎒",
+    description: "End-of-day steps with a countdown and a celebration when the room is ready.",
+    category: "Management",
+    keywords: ["pack up", "dismissal", "end of day", "clean up", "routine", "checklist"],
+    defaultColor: "amber",
+    defaultSize: "M",
+    usesRoster: false,
+    defaultConfig: () => ({ steps: DEFAULT_PACKUP.map(([emoji, text]) => ({ id: uid("pk"), emoji, text })), seconds: 120 }),
+  },
+  celebrate: {
+    type: "celebrate",
+    name: "Star Student & Birthdays",
+    emoji: "🌟",
+    description: "Star Student of the week with the reason, and birthday banners on the big day.",
+    category: "Rewards",
+    keywords: ["star student", "student of the week", "birthday", "celebrate", "recognition", "shout out"],
+    defaultColor: "pink",
+    defaultSize: "M",
+    usesRoster: false,
+    defaultConfig: () => ({ byClass: {}, party: true }),
+    // Names and birthdays never travel with a favorite, a pack or an account.
+    favoriteConfig: (c) => ({ ...c, byClass: {} }),
+  },
   reminders: {
     type: "reminders",
     name: "Reminders",
@@ -454,7 +557,8 @@ export const PACKS: WidgetPack[] = [
   { id: "activities", name: "Interactive Activities", emoji: "🎲", description: "Dice, spinner, choices, coin, groups and a turn queue.", types: ["dice", "spinner", "choice", "coin", "groups", "queue"] },
   { id: "learning", name: "Learning Games", emoji: "🧠", description: "Quick Fact Game, Fast Facts math flash cards and anchor charts.", types: ["quiz", "fastfacts", "anchor"] },
   { id: "rewards", name: "Rewards", emoji: "🏆", description: "Reward tracker and tally counter.", types: ["reward", "tally"] },
-  { id: "schedule", name: "Schedule & Routines", emoji: "🗓️", description: "Schedule awareness and private reminders.", types: ["schedule", "reminders"] },
+  { id: "schedule", name: "Schedule & Routines", emoji: "🗓️", description: "Bell schedule, lesson flow, countdowns, reminders and the pack-up check.", types: ["schedule", "lessonflow", "countdown", "reminders", "packup"] },
+  { id: "community", name: "Classroom Community", emoji: "🌟", description: "Class jobs, Star Student and birthdays, and exit tickets.", types: ["jobs", "celebrate", "exitticket"] },
 ];
 
 export function defOf(type: WidgetType): WidgetDefinition {

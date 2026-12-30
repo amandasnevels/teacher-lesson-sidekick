@@ -28,6 +28,12 @@ import HallPass from "./hallpass/HallPass";
 import ICan, { IWillWidget } from "./ican/ICan";
 import Champs from "./champs/Champs";
 import Anchor from "./anchor/Anchor";
+import Countdown from "./countdown/Countdown";
+import Jobs from "./jobs/Jobs";
+import ExitTicket from "./exitticket/ExitTicket";
+import PackUp from "./packup/PackUp";
+import Celebrate from "./celebrate/Celebrate";
+import LessonFlow from "./lessonflow/LessonFlow";
 
 export const WIDGET_MODULES: Record<WidgetType, WidgetModule> = {
   timer: Timer,
@@ -59,4 +65,10 @@ export const WIDGET_MODULES: Record<WidgetType, WidgetModule> = {
   iwill: IWillWidget,
   champs: Champs,
   anchor: Anchor,
+  countdown: Countdown,
+  jobs: Jobs,
+  exitticket: ExitTicket,
+  packup: PackUp,
+  celebrate: Celebrate,
+  lessonflow: LessonFlow,
 };

@@ -1,4 +1,5 @@
 import { parseHM } from "./time";
+import { dayLetter, isWeekend, type AbRotation, type DayLetter } from "./calendar";
 
 export interface Period {
   id: string;
@@ -7,6 +8,46 @@ export interface Period {
   end: string; // HH:MM
   /** Class taught this period: becomes the Active Class when the period starts. */
   classId?: string | null;
+  /** With A/B days on: which days this period meets. Missing = every day. */
+  days?: "all" | DayLetter;
+}
+
+/** A different bell schedule used on the dates you pick (early release, testing, assembly). */
+export interface AltSchedule {
+  id: string;
+  name: string;
+  periods: Period[];
+  dates: string[];
+}
+
+/** The calendar part of a Schedule widget's settings. */
+export interface ScheduleCalendar {
+  periods: Period[];
+  ab?: AbRotation;
+  alts?: AltSchedule[];
+  noSchool?: string[];
+}
+
+export interface TodaysSchedule {
+  periods: Period[];
+  letter: DayLetter | null;
+  /** The alternate schedule in use today, if any. */
+  alt: AltSchedule | null;
+  noSchool: boolean;
+  weekend: boolean;
+}
+
+/** Which periods run on a given day: no-school dates, then alternate schedules, then A/B days. */
+export function todaysSchedule(c: ScheduleCalendar, key: string): TodaysSchedule {
+  const noSchoolList = c.noSchool ?? [];
+  const weekend = isWeekend(key);
+  if (noSchoolList.includes(key)) return { periods: [], letter: null, alt: null, noSchool: true, weekend };
+  const alt = (c.alts ?? []).find((a) => a.dates.includes(key)) ?? null;
+  const letter = dayLetter(c.ab, key, noSchoolList);
+  const base = alt ? alt.periods : c.periods ?? [];
+  // Periods tied to a letter only meet on that letter's days (never on weekends or days off).
+  const periods = c.ab?.enabled ? base.filter((p) => !p.days || p.days === "all" || p.days === letter) : base;
+  return { periods, letter, alt, noSchool: false, weekend };
 }
 
 export interface ScheduleNow {

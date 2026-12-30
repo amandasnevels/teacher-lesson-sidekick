@@ -14,6 +14,7 @@ import { onRestore, type TimerSession } from "@/widgets/timer/timerLogic";
 import { AppShell } from "./AppShell";
 import { TimerEngine } from "./engines/TimerEngine";
 import { ReminderEngine } from "./engines/ReminderEngine";
+import { LessonFlowEngine } from "./engines/LessonFlowEngine";
 import { Shortcuts } from "./engines/Shortcuts";
 import { HallPassEngine } from "./engines/HallPassEngine";
 import { ChampsVoiceSync } from "./engines/ChampsVoiceSync";
@@ -121,6 +122,7 @@ export default function App() {
       <Walkthrough />
       <TimerEngine />
       <ReminderEngine />
+      <LessonFlowEngine />
       <Shortcuts />
       <HallPassEngine />
       <ChampsVoiceSync />
