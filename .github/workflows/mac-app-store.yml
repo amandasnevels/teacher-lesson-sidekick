@@ -30,6 +30,11 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Validate ELPS, TypeScript and unit tests
+        run: |
+          python3 scripts/build-elps.py
+          npm run typecheck
+          npm test
       - name: Build the offline copy
         run: |
           SIDEKICK_DESKTOP=1 npx next build
