@@ -1,1 +1,1080 @@
-{"plds":[{"domain":"listening","band":"K-12","level":"beginning","summary":"Beginning ELLs have little or no ability to understand spoken English in academic and social settings.","bullets":["struggle to understand simple conversations and simple discussions even when the topics are familiar and the speaker uses linguistic supports such as visuals, slower speech and other verbal cues, and gestures","struggle to identify and distinguish individual words and phrases during social and instructional interactions that have not been intentionally modified for ELLs","may not seek clarification in English when failing to comprehend the English they hear; frequently remain silent, watching others for cues"],"cite":"19 TAC §74.4(d)(1)(A)"},{"domain":"listening","band":"K-12","level":"intermediate","summary":"Intermediate ELLs have the ability to understand simple, high-frequency spoken English used in routine academic and social settings.","bullets":["usually understand simple or routine directions, as well as short, simple conversations and short, simple discussions on familiar topics; when topics are unfamiliar, require extensive linguistic supports and adaptations such as visuals, slower speech and other verbal cues, simplified language, gestures, and preteaching to preview or build topic-related vocabulary","often identify and distinguish key words and phrases necessary to understand the general meaning during social and basic instructional interactions that have not been intentionally modified for ELLs","have the ability to seek clarification in English when failing to comprehend the English they hear by requiring/requesting the speaker to repeat, slow down, or rephrase speech"],"cite":"19 TAC §74.4(d)(1)(B)"},{"domain":"listening","band":"K-12","level":"advanced","summary":"Advanced ELLs have the ability to understand, with second language acquisition support, grade-appropriate spoken English used in academic and social settings.","bullets":["usually understand longer, more elaborated directions, conversations, and discussions on familiar and some unfamiliar topics, but sometimes need processing time and sometimes depend on visuals, verbal cues, and gestures to support understanding","understand most main points, most important details, and some implicit information during social and basic instructional interactions that have not been intentionally modified for ELLs","occasionally require/request the speaker to repeat, slow down, or rephrase to clarify the meaning of the English they hear"],"cite":"19 TAC §74.4(d)(1)(C)"},{"domain":"listening","band":"K-12","level":"advancedHigh","summary":"Advanced high ELLs have the ability to understand, with minimal second language acquisition support, grade-appropriate spoken English used in academic and social settings.","bullets":["understand longer, elaborated directions, conversations, and discussions on familiar and unfamiliar topics with occasional need for processing time and with little dependence on visuals, verbal cues, and gestures; some exceptions when complex academic or highly specialized language is used","understand main points, important details, and implicit information at a level nearly comparable to native English-speaking peers during social and instructional interactions","rarely require/request the speaker to repeat, slow down, or rephrase to clarify the meaning of the English they hear"],"cite":"19 TAC §74.4(d)(1)(D)"},{"domain":"speaking","band":"K-12","level":"beginning","summary":"Beginning ELLs have little or no ability to speak English in academic and social settings.","bullets":["mainly speak using single words and short phrases consisting of recently practiced, memorized, or highly familiar material to get immediate needs met; may be hesitant to speak and often give up in their attempts to communicate","speak using a very limited bank of high-frequency, high-need, concrete vocabulary, including key words and expressions needed for basic communication in academic and social contexts","lack the knowledge of English grammar necessary to connect ideas and speak in sentences; can sometimes produce sentences using recently practiced, memorized, or highly familiar material","exhibit second language acquisition errors that may hinder overall communication, particularly when trying to convey information beyond memorized, practiced, or highly familiar material","typically use pronunciation that significantly inhibits communication"],"cite":"19 TAC §74.4(d)(2)(A)"},{"domain":"speaking","band":"K-12","level":"intermediate","summary":"Intermediate ELLs have the ability to speak in a simple manner using English commonly heard in routine academic and social settings.","bullets":["are able to express simple, original messages, speak using sentences, and participate in short conversations and classroom interactions; may hesitate frequently and for long periods to think about how to communicate desired meaning","speak simply using basic vocabulary needed in everyday social interactions and routine academic contexts; rarely have vocabulary to speak in detail","exhibit an emerging awareness of English grammar and speak using mostly simple sentence structures and simple tenses; are most comfortable speaking in present tense","exhibit second language acquisition errors that may hinder overall communication when trying to use complex or less familiar English","use pronunciation that can usually be understood by people accustomed to interacting with ELLs"],"cite":"19 TAC §74.4(d)(2)(B)"},{"domain":"speaking","band":"K-12","level":"advanced","summary":"Advanced ELLs have the ability to speak using grade-appropriate English, with second language acquisition support, in academic and social settings.","bullets":["are able to participate comfortably in most conversations and academic discussions on familiar topics, with some pauses to restate, repeat, or search for words and phrases to clarify meaning","discuss familiar academic topics using content-based terms and common abstract vocabulary; can usually speak in some detail on familiar topics","have a grasp of basic grammar features, including a basic ability to narrate and describe in present, past, and future tenses; have an emerging ability to use complex sentences and complex grammar features","make errors that interfere somewhat with communication when using complex grammar structures, long sentences, and less familiar words and expressions","may mispronounce words, but use pronunciation that can usually be understood by people not accustomed to interacting with ELLs"],"cite":"19 TAC §74.4(d)(2)(C)"},{"domain":"speaking","band":"K-12","level":"advancedHigh","summary":"Advanced high ELLs have the ability to speak using grade-appropriate English, with minimal second language acquisition support, in academic and social settings.","bullets":["are able to participate in extended discussions on a variety of social and grade-appropriate academic topics with only occasional disruptions, hesitations, or pauses","communicate effectively using abstract and content-based vocabulary during classroom instructional tasks, with some exceptions when low-frequency or academically demanding vocabulary is needed; use many of the same idioms and colloquialisms as their native English-speaking peers","can use English grammar structures and complex sentences to narrate and describe at a level nearly comparable to native English-speaking peers","make few second language acquisition errors that interfere with overall communication","may mispronounce words, but rarely use pronunciation that interferes with overall communication"],"cite":"19 TAC §74.4(d)(2)(D)"},{"domain":"reading","band":"K-1","level":"beginning","summary":"Beginning ELLs have little or no ability to use the English language to build foundational reading skills.","bullets":["derive little or no meaning from grade-appropriate stories read aloud in English, unless the stories are:","begin to recognize and understand environmental print in English such as signs, labeled items, names of peers, and logos","have difficulty decoding most grade-appropriate English text because they:"],"cite":"19 TAC §74.4(d)(3)(A)"},{"domain":"reading","band":"K-1","level":"intermediate","summary":"Intermediate ELLs have a limited ability to use the English language to build foundational reading skills.","bullets":["demonstrate limited comprehension (key words and general meaning) of grade-appropriate stories read aloud in English, unless the stories include:","regularly recognize and understand common environmental print in English such as signs, labeled items, names of peers, logos","have difficulty decoding grade-appropriate English text because they:"],"cite":"19 TAC §74.4(d)(3)(B)"},{"domain":"reading","band":"K-1","level":"advanced","summary":"Advanced ELLs have the ability to use the English language, with second language acquisition support, to build foundational reading skills.","bullets":["demonstrate comprehension of most main points and most supporting ideas in grade-appropriate stories read aloud in English, although they may still depend on visual and linguistic supports to gain or confirm meaning","recognize some basic English vocabulary and high-frequency words in isolated print","with second language acquisition support, are able to decode most grade-appropriate English text because they:"],"cite":"19 TAC §74.4(d)(3)(C)"},{"domain":"reading","band":"K-1","level":"advancedHigh","summary":"Advanced high ELLs have the ability to use the English language, with minimal second language acquisition support, to build foundational reading skills.","bullets":["demonstrate, with minimal second language acquisition support and at a level nearly comparable to native English-speaking peers, comprehension of main points and supporting ideas (explicit and implicit) in grade-appropriate stories read aloud in English","with some exceptions, recognize sight vocabulary and high-frequency words to a degree nearly comparable to that of native English-speaking peers","with minimal second language acquisition support, have an ability to decode and understand grade-appropriate English text at a level nearly comparable to native English-speaking peers"],"cite":"19 TAC §74.4(d)(3)(D)"},{"domain":"reading","band":"2-12","level":"beginning","summary":"Beginning ELLs have little or no ability to read and understand English used in academic and social contexts.","bullets":["read and understand the very limited recently practiced, memorized, or highly familiar English they have learned; vocabulary predominantly includes:","read slowly, word by word","have a very limited sense of English language structures","comprehend predominantly isolated familiar words and phrases; comprehend some sentences in highly routine contexts or recently practiced, highly familiar text","are highly dependent on visuals and prior knowledge to derive meaning from text in English","are able to apply reading comprehension skills in English only when reading texts written for this level"],"cite":"19 TAC §74.4(d)(4)(A)"},{"domain":"reading","band":"2-12","level":"intermediate","summary":"Intermediate ELLs have the ability to read and understand simple, high-frequency English used in routine academic and social contexts.","bullets":["read and understand English vocabulary on a somewhat wider range of topics and with increased depth; vocabulary predominantly includes:","often read slowly and in short phrases; may re-read to clarify meaning","have a growing understanding of basic, routinely used English language structures","understand simple sentences in short, connected texts, but are dependent on visual cues, topic familiarity, prior knowledge, pretaught topic-related vocabulary, story predictability, and teacher/peer assistance to sustain comprehension","struggle to independently read and understand grade-level texts","are able to apply basic and some higher-order comprehension skills when reading texts that are linguistically accommodated and/or simplified for this level"],"cite":"19 TAC §74.4(d)(4)(B)"},{"domain":"reading","band":"2-12","level":"advanced","summary":"Advanced ELLs have the ability to read and understand, with second language acquisition support, grade-appropriate English used in academic and social contexts.","bullets":["read and understand, with second language acquisition support, a variety of grade-appropriate English vocabulary used in social and academic contexts:","read longer phrases and simple sentences from familiar text with appropriate rate and speed","are developing skill in using their growing familiarity with English language structures to construct meaning of grade-appropriate text","are able to apply basic and higher-order comprehension skills when reading grade-appropriate text, but are still occasionally dependent on visuals, teacher/peer assistance, and other linguistically accommodated text features to determine or clarify meaning, particularly with unfamiliar topics"],"cite":"19 TAC §74.4(d)(4)(C)"},{"domain":"reading","band":"2-12","level":"advancedHigh","summary":"Advanced high ELLs have the ability to read and understand, with minimal second language acquisition support, grade-appropriate English used in academic and social contexts.","bullets":["read and understand vocabulary at a level nearly comparable to that of their native English-speaking peers, with some exceptions when low-frequency or specialized vocabulary is used","generally read grade-appropriate, familiar text with appropriate rate, speed, intonation, and expression","are able to, at a level nearly comparable to native English-speaking peers, use their familiarity with English language structures to construct meaning of grade-appropriate text","are able to apply, with minimal second language acquisition support and at a level nearly comparable to native English-speaking peers, basic and higher-order comprehension skills when reading grade-appropriate text"],"cite":"19 TAC §74.4(d)(4)(D)"},{"domain":"writing","band":"K-1","level":"beginning","summary":"Beginning ELLs have little or no ability to use the English language to build foundational writing skills.","bullets":["are unable to use English to explain self-generated writing such as stories they have created or other personal expressions, including emergent forms of writing (pictures, letter-like forms, mock words, scribbling, etc.)","know too little English to participate meaningfully in grade-appropriate shared writing activities using the English language","cannot express themselves meaningfully in self-generated, connected written text in English beyond the level of high-frequency, concrete words, phrases, or short sentences that have been recently practiced and/or memorized","may demonstrate little or no awareness of English print conventions"],"cite":"19 TAC §74.4(d)(5)(A)"},{"domain":"writing","band":"K-1","level":"intermediate","summary":"Intermediate ELLs have a limited ability to use the English language to build foundational writing skills.","bullets":["know enough English to explain briefly and simply self-generated writing, including emergent forms of writing, as long as the topic is highly familiar and concrete and requires very high-frequency English","can participate meaningfully in grade-appropriate shared writing activities using the English language only when the writing topic is highly familiar and concrete and requires very high-frequency English","express themselves meaningfully in self-generated, connected written text in English when their writing is limited to short sentences featuring simple, concrete English used frequently in class","frequently exhibit features of their primary language when writing in English such as primary language words, spelling patterns, word order, and literal translating"],"cite":"19 TAC §74.4(d)(5)(B)"},{"domain":"writing","band":"K-1","level":"advanced","summary":"Advanced ELLs have the ability to use the English language to build, with second language acquisition support, foundational writing skills.","bullets":["use predominantly grade-appropriate English to explain, in some detail, most self-generated writing, including emergent forms of writing","can participate meaningfully, with second language acquisition support, in most grade-appropriate shared writing activities using the English language","although second language acquisition support is needed, have an emerging ability to express themselves in self-generated, connected written text in English in a grade-appropriate manner","occasionally exhibit second language acquisition errors when writing in English"],"cite":"19 TAC §74.4(d)(5)(C)"},{"domain":"writing","band":"K-1","level":"advancedHigh","summary":"Advanced high ELLs have the ability to use the English language to build, with minimal second language acquisition support, foundational writing skills.","bullets":["use English at a level of complexity and detail nearly comparable to that of native English-speaking peers when explaining self-generated writing, including emergent forms of writing","can participate meaningfully in most grade-appropriate shared writing activities using the English language","although minimal second language acquisition support may be needed, express themselves in self-generated, connected written text in English in a manner nearly comparable to their native English-speaking peers"],"cite":"19 TAC §74.4(d)(5)(D)"},{"domain":"writing","band":"2-12","level":"beginning","summary":"Beginning ELLs lack the English vocabulary and grasp of English language structures necessary to address grade-appropriate writing tasks meaningfully.","bullets":["have little or no ability to use the English language to express ideas in writing and engage meaningfully in grade-appropriate writing assignments in content area instruction","lack the English necessary to develop or demonstrate elements of grade-appropriate writing such as focus and coherence, conventions, organization, voice, and development of ideas in English","exhibit writing features typical at this level, including:"],"cite":"19 TAC §74.4(d)(6)(A)"},{"domain":"writing","band":"2-12","level":"intermediate","summary":"Intermediate ELLs have enough English vocabulary and enough grasp of English language structures to address grade-appropriate writing tasks in a limited way.","bullets":["have a limited ability to use the English language to express ideas in writing and engage meaningfully in grade-appropriate writing assignments in content area instruction","are limited in their ability to develop or demonstrate elements of grade-appropriate writing in English; communicate best when topics are highly familiar and concrete, and require simple, high-frequency English","exhibit writing features typical at this level, including:"],"cite":"19 TAC §74.4(d)(6)(B)"},{"domain":"writing","band":"2-12","level":"advanced","summary":"Advanced ELLs have enough English vocabulary and command of English language structures to address grade-appropriate writing tasks, although second language acquisition support is needed.","bullets":["are able to use the English language, with second language acquisition support, to express ideas in writing and engage meaningfully in grade-appropriate writing assignments in content area instruction","know enough English to be able to develop or demonstrate elements of grade-appropriate writing in English, although second language acquisition support is particularly needed when topics are abstract, academically challenging, or unfamiliar","exhibit writing features typical at this level, including:"],"cite":"19 TAC §74.4(d)(6)(C)"},{"domain":"writing","band":"2-12","level":"advancedHigh","summary":"Advanced high ELLs have acquired the English vocabulary and command of English language structures necessary to address grade-appropriate writing tasks with minimal second language acquisition support.","bullets":["are able to use the English language, with minimal second language acquisition support, to express ideas in writing and engage meaningfully in grade-appropriate writing assignments in content area instruction","know enough English to be able to develop or demonstrate, with minimal second language acquisition support, elements of grade-appropriate writing in English","exhibit writing features typical at this level, including:"],"cite":"19 TAC §74.4(d)(6)(D)"}],"source":"19 Texas Administrative Code §74.4 (English Language Proficiency Standards), via law.cornell.edu","retrieved":"2026-11-15","items":[{"id":"74.4:1A","code":"ELPS 1A","domain":"strategies","domainLabel":"Learning Strategies","text":"use prior knowledge and experiences to understand meanings in English","iwill":"I will use prior knowledge and experiences to understand meanings in English.","cite":"19 TAC §74.4(c)(1)(A)"},{"id":"74.4:1B","code":"ELPS 1B","domain":"strategies","domainLabel":"Learning Strategies","text":"monitor oral and written language production and employ self-corrective techniques or other resources","iwill":"I will monitor oral and written language production and employ self-corrective techniques or other resources.","cite":"19 TAC §74.4(c)(1)(B)"},{"id":"74.4:1C","code":"ELPS 1C","domain":"strategies","domainLabel":"Learning Strategies","text":"use strategic learning techniques such as concept mapping, drawing, memorizing, comparing, contrasting, and reviewing to acquire basic and grade-level vocabulary","iwill":"I will use strategic learning techniques such as concept mapping, drawing, memorizing, comparing, contrasting, and reviewing to acquire basic and grade-level vocabulary.","cite":"19 TAC §74.4(c)(1)(C)"},{"id":"74.4:1D","code":"ELPS 1D","domain":"strategies","domainLabel":"Learning Strategies","text":"speak using learning strategies such as requesting assistance, employing non-verbal cues, and using synonyms and circumlocution (conveying ideas by defining or describing when exact English words are not known)","iwill":"I will speak using learning strategies such as requesting assistance, employing non-verbal cues, and using synonyms and circumlocution (conveying ideas by defining or describing when exact English words are not known).","cite":"19 TAC §74.4(c)(1)(D)"},{"id":"74.4:1E","code":"ELPS 1E","domain":"strategies","domainLabel":"Learning Strategies","text":"internalize new basic and academic language by using and reusing it in meaningful ways in speaking and writing activities that build concept and language attainment","iwill":"I will internalize new basic and academic language by using and reusing it in meaningful ways in speaking and writing activities that build concept and language attainment.","cite":"19 TAC §74.4(c)(1)(E)"},{"id":"74.4:1F","code":"ELPS 1F","domain":"strategies","domainLabel":"Learning Strategies","text":"use accessible language and learn new and essential language in the process","iwill":"I will use accessible language and learn new and essential language in the process.","cite":"19 TAC §74.4(c)(1)(F)"},{"id":"74.4:1G","code":"ELPS 1G","domain":"strategies","domainLabel":"Learning Strategies","text":"demonstrate an increasing ability to distinguish between formal and informal English and an increasing knowledge of when to use each one commensurate with grade-level learning expectations","iwill":"I will demonstrate an increasing ability to distinguish between formal and informal English and an increasing knowledge of when to use each one commensurate with grade-level learning expectations.","cite":"19 TAC §74.4(c)(1)(G)"},{"id":"74.4:1H","code":"ELPS 1H","domain":"strategies","domainLabel":"Learning Strategies","text":"develop and expand repertoire of learning strategies such as reasoning inductively or deductively, looking for patterns in language, and analyzing sayings and expressions commensurate with grade-level learning expectations","iwill":"I will develop and expand repertoire of learning strategies such as reasoning inductively or deductively, looking for patterns in language, and analyzing sayings and expressions commensurate with grade-level learning expectations.","cite":"19 TAC §74.4(c)(1)(H)"},{"id":"74.4:2A","code":"ELPS 2A","domain":"listening","domainLabel":"Listening","text":"distinguish sounds and intonation patterns of English with increasing ease","iwill":"I will distinguish sounds and intonation patterns of English with increasing ease.","cite":"19 TAC §74.4(c)(2)(A)"},{"id":"74.4:2B","code":"ELPS 2B","domain":"listening","domainLabel":"Listening","text":"recognize elements of the English sound system in newly acquired vocabulary such as long and short vowels, silent letters, and consonant clusters","iwill":"I will recognize elements of the English sound system in newly acquired vocabulary such as long and short vowels, silent letters, and consonant clusters.","cite":"19 TAC §74.4(c)(2)(B)"},{"id":"74.4:2C","code":"ELPS 2C","domain":"listening","domainLabel":"Listening","text":"learn new language structures, expressions, and basic and academic vocabulary heard during classroom instruction and interactions","iwill":"I will learn new language structures, expressions, and basic and academic vocabulary heard during classroom instruction and interactions.","cite":"19 TAC §74.4(c)(2)(C)"},{"id":"74.4:2D","code":"ELPS 2D","domain":"listening","domainLabel":"Listening","text":"monitor understanding of spoken language during classroom instruction and interactions and seek clarification as needed","iwill":"I will monitor understanding of spoken language during classroom instruction and interactions and seek clarification as needed.","cite":"19 TAC §74.4(c)(2)(D)"},{"id":"74.4:2E","code":"ELPS 2E","domain":"listening","domainLabel":"Listening","text":"use visual, contextual, and linguistic support to enhance and confirm understanding of increasingly complex and elaborated spoken language","iwill":"I will use visual, contextual, and linguistic support to enhance and confirm understanding of increasingly complex and elaborated spoken language.","cite":"19 TAC §74.4(c)(2)(E)"},{"id":"74.4:2F","code":"ELPS 2F","domain":"listening","domainLabel":"Listening","text":"listen to and derive meaning from a variety of media such as audio tape, video, DVD, and CD ROM to build and reinforce concept and language attainment","iwill":"I will listen to and derive meaning from a variety of media such as audio tape, video, DVD, and CD ROM to build and reinforce concept and language attainment.","cite":"19 TAC §74.4(c)(2)(F)"},{"id":"74.4:2G","code":"ELPS 2G","domain":"listening","domainLabel":"Listening","text":"understand the general meaning, main points, and important details of spoken language ranging from situations in which topics, language, and contexts are familiar to unfamiliar","iwill":"I will understand the general meaning, main points, and important details of spoken language ranging from situations in which topics, language, and contexts are familiar to unfamiliar.","cite":"19 TAC §74.4(c)(2)(G)"},{"id":"74.4:2H","code":"ELPS 2H","domain":"listening","domainLabel":"Listening","text":"understand implicit ideas and information in increasingly complex spoken language commensurate with grade-level learning expectations","iwill":"I will understand implicit ideas and information in increasingly complex spoken language commensurate with grade-level learning expectations.","cite":"19 TAC §74.4(c)(2)(H)"},{"id":"74.4:2I","code":"ELPS 2I","domain":"listening","domainLabel":"Listening","text":"demonstrate listening comprehension of increasingly complex spoken English by following directions, retelling or summarizing spoken messages, responding to questions and requests, collaborating with peers, and taking notes commensurate with content and grade-level needs","iwill":"I will demonstrate listening comprehension of increasingly complex spoken English by following directions, retelling or summarizing spoken messages, responding to questions and requests, collaborating with peers, and taking notes commensurate with content and grade-level needs.","cite":"19 TAC §74.4(c)(2)(I)"},{"id":"74.4:3A","code":"ELPS 3A","domain":"speaking","domainLabel":"Speaking","text":"practice producing sounds of newly acquired vocabulary such as long and short vowels, silent letters, and consonant clusters to pronounce English words in a manner that is increasingly comprehensible","iwill":"I will practice producing sounds of newly acquired vocabulary such as long and short vowels, silent letters, and consonant clusters to pronounce English words in a manner that is increasingly comprehensible.","cite":"19 TAC §74.4(c)(3)(A)"},{"id":"74.4:3B","code":"ELPS 3B","domain":"speaking","domainLabel":"Speaking","text":"expand and internalize initial English vocabulary by learning and using high-frequency English words necessary for identifying and describing people, places, and objects, by retelling simple stories and basic information represented or supported by pictures, and by learning and using routine language needed for classroom communication","iwill":"I will expand and internalize initial English vocabulary by learning and using high-frequency English words necessary for identifying and describing people, places, and objects, by retelling simple stories and basic information represented or supported by pictures, and by learning and using routine language needed for classroom communication.","cite":"19 TAC §74.4(c)(3)(B)"},{"id":"74.4:3C","code":"ELPS 3C","domain":"speaking","domainLabel":"Speaking","text":"speak using a variety of grammatical structures, sentence lengths, sentence types, and connecting words with increasing accuracy and ease as more English is acquired","iwill":"I will speak using a variety of grammatical structures, sentence lengths, sentence types, and connecting words with increasing accuracy and ease as more English is acquired.","cite":"19 TAC §74.4(c)(3)(C)"},{"id":"74.4:3D","code":"ELPS 3D","domain":"speaking","domainLabel":"Speaking","text":"speak using grade-level content area vocabulary in context to internalize new English words and build academic language proficiency","iwill":"I will speak using grade-level content area vocabulary in context to internalize new English words and build academic language proficiency.","cite":"19 TAC §74.4(c)(3)(D)"},{"id":"74.4:3E","code":"ELPS 3E","domain":"speaking","domainLabel":"Speaking","text":"share information in cooperative learning interactions","iwill":"I will share information in cooperative learning interactions.","cite":"19 TAC §74.4(c)(3)(E)"},{"id":"74.4:3F","code":"ELPS 3F","domain":"speaking","domainLabel":"Speaking","text":"ask and give information ranging from using a very limited bank of high-frequency, high-need, concrete vocabulary, including key words and expressions needed for basic communication in academic and social contexts, to using abstract and content-based vocabulary during extended speaking assignments","iwill":"I will ask and give information ranging from using a very limited bank of high-frequency, high-need, concrete vocabulary, including key words and expressions needed for basic communication in academic and social contexts, to using abstract and content-based vocabulary during extended speaking assignments.","cite":"19 TAC §74.4(c)(3)(F)"},{"id":"74.4:3G","code":"ELPS 3G","domain":"speaking","domainLabel":"Speaking","text":"express opinions, ideas, and feelings ranging from communicating single words and short phrases to participating in extended discussions on a variety of social and grade-appropriate academic topics","iwill":"I will express opinions, ideas, and feelings ranging from communicating single words and short phrases to participating in extended discussions on a variety of social and grade-appropriate academic topics.","cite":"19 TAC §74.4(c)(3)(G)"},{"id":"74.4:3H","code":"ELPS 3H","domain":"speaking","domainLabel":"Speaking","text":"narrate, describe, and explain with increasing specificity and detail as more English is acquired","iwill":"I will narrate, describe, and explain with increasing specificity and detail as more English is acquired.","cite":"19 TAC §74.4(c)(3)(H)"},{"id":"74.4:3I","code":"ELPS 3I","domain":"speaking","domainLabel":"Speaking","text":"adapt spoken language appropriately for formal and informal purposes","iwill":"I will adapt spoken language appropriately for formal and informal purposes.","cite":"19 TAC §74.4(c)(3)(I)"},{"id":"74.4:3J","code":"ELPS 3J","domain":"speaking","domainLabel":"Speaking","text":"respond orally to information presented in a wide variety of print, electronic, audio, and visual media to build and reinforce concept and language attainment","iwill":"I will respond orally to information presented in a wide variety of print, electronic, audio, and visual media to build and reinforce concept and language attainment.","cite":"19 TAC §74.4(c)(3)(J)"},{"id":"74.4:4A","code":"ELPS 4A","domain":"reading","domainLabel":"Reading","text":"learn relationships between sounds and letters of the English language and decode (sound out) words using a combination of skills such as recognizing sound-letter relationships and identifying cognates, affixes, roots, and base words","iwill":"I will learn relationships between sounds and letters of the English language and decode (sound out) words using a combination of skills such as recognizing sound-letter relationships and identifying cognates, affixes, roots, and base words.","cite":"19 TAC §74.4(c)(4)(A)"},{"id":"74.4:4B","code":"ELPS 4B","domain":"reading","domainLabel":"Reading","text":"recognize directionality of English reading such as left to right and top to bottom","iwill":"I will recognize directionality of English reading such as left to right and top to bottom.","cite":"19 TAC §74.4(c)(4)(B)"},{"id":"74.4:4C","code":"ELPS 4C","domain":"reading","domainLabel":"Reading","text":"develop basic sight vocabulary, derive meaning of environmental print, and comprehend English vocabulary and language structures used routinely in written classroom materials","iwill":"I will develop basic sight vocabulary, derive meaning of environmental print, and comprehend English vocabulary and language structures used routinely in written classroom materials.","cite":"19 TAC §74.4(c)(4)(C)"},{"id":"74.4:4D","code":"ELPS 4D","domain":"reading","domainLabel":"Reading","text":"use prereading supports such as graphic organizers, illustrations, and pretaught topic-related vocabulary and other prereading activities to enhance comprehension of written text","iwill":"I will use prereading supports such as graphic organizers, illustrations, and pretaught topic-related vocabulary and other prereading activities to enhance comprehension of written text.","cite":"19 TAC §74.4(c)(4)(D)"},{"id":"74.4:4E","code":"ELPS 4E","domain":"reading","domainLabel":"Reading","text":"read linguistically accommodated content area material with a decreasing need for linguistic accommodations as more English is learned","iwill":"I will read linguistically accommodated content area material with a decreasing need for linguistic accommodations as more English is learned.","cite":"19 TAC §74.4(c)(4)(E)"},{"id":"74.4:4F","code":"ELPS 4F","domain":"reading","domainLabel":"Reading","text":"use visual and contextual support and support from peers and teachers to read grade-appropriate content area text, enhance and confirm understanding, and develop vocabulary, grasp of language structures, and background knowledge needed to comprehend increasingly challenging language","iwill":"I will use visual and contextual support and support from peers and teachers to read grade-appropriate content area text, enhance and confirm understanding, and develop vocabulary, grasp of language structures, and background knowledge needed to comprehend increasingly challenging language.","cite":"19 TAC §74.4(c)(4)(F)"},{"id":"74.4:4G","code":"ELPS 4G","domain":"reading","domainLabel":"Reading","text":"demonstrate comprehension of increasingly complex English by participating in shared reading, retelling or summarizing material, responding to questions, and taking notes commensurate with content area and grade level needs","iwill":"I will demonstrate comprehension of increasingly complex English by participating in shared reading, retelling or summarizing material, responding to questions, and taking notes commensurate with content area and grade level needs.","cite":"19 TAC §74.4(c)(4)(G)"},{"id":"74.4:4H","code":"ELPS 4H","domain":"reading","domainLabel":"Reading","text":"read silently with increasing ease and comprehension for longer periods","iwill":"I will read silently with increasing ease and comprehension for longer periods.","cite":"19 TAC §74.4(c)(4)(H)"},{"id":"74.4:4I","code":"ELPS 4I","domain":"reading","domainLabel":"Reading","text":"demonstrate English comprehension and expand reading skills by employing basic reading skills such as demonstrating understanding of supporting ideas and details in text and graphic sources, summarizing text, and distinguishing main ideas from details commensurate with content area needs","iwill":"I will demonstrate English comprehension and expand reading skills by employing basic reading skills such as demonstrating understanding of supporting ideas and details in text and graphic sources, summarizing text, and distinguishing main ideas from details commensurate with content area needs.","cite":"19 TAC §74.4(c)(4)(I)"},{"id":"74.4:4J","code":"ELPS 4J","domain":"reading","domainLabel":"Reading","text":"demonstrate English comprehension and expand reading skills by employing inferential skills such as predicting, making connections between ideas, drawing inferences and conclusions from text and graphic sources, and finding supporting text evidence commensurate with content area needs","iwill":"I will demonstrate English comprehension and expand reading skills by employing inferential skills such as predicting, making connections between ideas, drawing inferences and conclusions from text and graphic sources, and finding supporting text evidence commensurate with content area needs.","cite":"19 TAC §74.4(c)(4)(J)"},{"id":"74.4:4K","code":"ELPS 4K","domain":"reading","domainLabel":"Reading","text":"demonstrate English comprehension and expand reading skills by employing analytical skills such as evaluating written information and performing critical analyses commensurate with content area and grade-level needs","iwill":"I will demonstrate English comprehension and expand reading skills by employing analytical skills such as evaluating written information and performing critical analyses commensurate with content area and grade-level needs.","cite":"19 TAC §74.4(c)(4)(K)"},{"id":"74.4:5A","code":"ELPS 5A","domain":"writing","domainLabel":"Writing","text":"learn relationships between sounds and letters of the English language to represent sounds when writing in English","iwill":"I will learn relationships between sounds and letters of the English language to represent sounds when writing in English.","cite":"19 TAC §74.4(c)(5)(A)"},{"id":"74.4:5B","code":"ELPS 5B","domain":"writing","domainLabel":"Writing","text":"write using newly acquired basic vocabulary and content-based grade-level vocabulary","iwill":"I will write using newly acquired basic vocabulary and content-based grade-level vocabulary.","cite":"19 TAC §74.4(c)(5)(B)"},{"id":"74.4:5C","code":"ELPS 5C","domain":"writing","domainLabel":"Writing","text":"spell familiar English words with increasing accuracy, and employ English spelling patterns and rules with increasing accuracy as more English is acquired","iwill":"I will spell familiar English words with increasing accuracy, and employ English spelling patterns and rules with increasing accuracy as more English is acquired.","cite":"19 TAC §74.4(c)(5)(C)"},{"id":"74.4:5D","code":"ELPS 5D","domain":"writing","domainLabel":"Writing","text":"edit writing for standard grammar and usage, including subject-verb agreement, pronoun agreement, and appropriate verb tenses commensurate with grade-level expectations as more English is acquired","iwill":"I will edit writing for standard grammar and usage, including subject-verb agreement, pronoun agreement, and appropriate verb tenses commensurate with grade-level expectations as more English is acquired.","cite":"19 TAC §74.4(c)(5)(D)"},{"id":"74.4:5E","code":"ELPS 5E","domain":"writing","domainLabel":"Writing","text":"employ increasingly complex grammatical structures in content area writing commensurate with grade-level expectations, such as:","iwill":"I will employ increasingly complex grammatical structures in content area writing commensurate with grade-level expectations, such as:.","cite":"19 TAC §74.4(c)(5)(E)"},{"id":"74.4:5F","code":"ELPS 5F","domain":"writing","domainLabel":"Writing","text":"write using a variety of grade-appropriate sentence lengths, patterns, and connecting words to combine phrases, clauses, and sentences in increasingly accurate ways as more English is acquired","iwill":"I will write using a variety of grade-appropriate sentence lengths, patterns, and connecting words to combine phrases, clauses, and sentences in increasingly accurate ways as more English is acquired.","cite":"19 TAC §74.4(c)(5)(F)"},{"id":"74.4:5G","code":"ELPS 5G","domain":"writing","domainLabel":"Writing","text":"narrate, describe, and explain with increasing specificity and detail to fulfill content area writing needs as more English is acquired","iwill":"I will narrate, describe, and explain with increasing specificity and detail to fulfill content area writing needs as more English is acquired.","cite":"19 TAC §74.4(c)(5)(G)"}]}
+{
+  "source": "19 TAC §§120.20 and 120.21 (ELPS adopted 2024; implemented 2026–27)",
+  "sourceUrl": "https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch120b.pdf",
+  "retrieved": "2026-12-29",
+  "items": [
+    {
+      "id": "120.20:1A",
+      "code": "ELPS 1A",
+      "band": "K-3",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "distinguish sounds and intonation patterns by responding orally, in writing, or with gestures;",
+      "iwill": "I will distinguish sounds and intonation patterns by responding orally, in writing, or with gestures.",
+      "cite": "19 TAC §120.20(d)(1)(A)"
+    },
+    {
+      "id": "120.20:1B",
+      "code": "ELPS 1B",
+      "band": "K-3",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "demonstrate an understanding of content-area vocabulary when heard during formal and informal classroom interactions by responding with gestures or images, orally, or in writing;",
+      "iwill": "I will demonstrate an understanding of content-area vocabulary when heard during formal and informal classroom interactions by responding with gestures or images, orally, or in writing.",
+      "cite": "19 TAC §120.20(d)(1)(B)"
+    },
+    {
+      "id": "120.20:1C",
+      "code": "ELPS 1C",
+      "band": "K-3",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "follow oral directions with accuracy;",
+      "iwill": "I will follow oral directions with accuracy.",
+      "cite": "19 TAC §120.20(d)(1)(C)"
+    },
+    {
+      "id": "120.20:1D",
+      "code": "ELPS 1D",
+      "band": "K-3",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "use context to construct the meaning of descriptive language, words with multiple meanings, register, or figurative language such as idiomatic expressions heard during formal and informal classroom interactions;",
+      "iwill": "I will use context to construct the meaning of descriptive language, words with multiple meanings, register, or figurative language such as idiomatic expressions heard during formal and informal classroom interactions.",
+      "cite": "19 TAC §120.20(d)(1)(D)"
+    },
+    {
+      "id": "120.20:1E",
+      "code": "ELPS 1E",
+      "band": "K-3",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "demonstrate listening comprehension from information presented orally during formal and informal classroom interactions by recalling, retelling, responding, or asking for clarification or additional details; and",
+      "iwill": "I will demonstrate listening comprehension from information presented orally during formal and informal classroom interactions by recalling, retelling, responding, or asking for clarification or additional details.",
+      "cite": "19 TAC §120.20(d)(1)(E)"
+    },
+    {
+      "id": "120.20:1F",
+      "code": "ELPS 1F",
+      "band": "K-3",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "derive meaning from a variety of auditory multimedia sources to build and reinforce concepts and language acquisition.",
+      "iwill": "I will derive meaning from a variety of auditory multimedia sources to build and reinforce concepts and language acquisition.",
+      "cite": "19 TAC §120.20(d)(1)(F)"
+    },
+    {
+      "id": "120.20:2A",
+      "code": "ELPS 2A",
+      "band": "K-3",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "produce sounds of newly acquired vocabulary such as long and short vowels, silent letters, and consonant clusters to pronounce words with accuracy;",
+      "iwill": "I will produce sounds of newly acquired vocabulary such as long and short vowels, silent letters, and consonant clusters to pronounce words with accuracy.",
+      "cite": "19 TAC §120.20(d)(2)(A)"
+    },
+    {
+      "id": "120.20:2B",
+      "code": "ELPS 2B",
+      "band": "K-3",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "speak using content-area vocabulary during formal and informal classroom interactions to demonstrate acquisition of new words and high-frequency words;",
+      "iwill": "I will speak using content-area vocabulary during formal and informal classroom interactions to demonstrate acquisition of new words and high-frequency words.",
+      "cite": "19 TAC §120.20(d)(2)(B)"
+    },
+    {
+      "id": "120.20:2C",
+      "code": "ELPS 2C",
+      "band": "K-3",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "speak using a variety of language and grammatical structures, sentence lengths and types, and connecting words;",
+      "iwill": "I will speak using a variety of language and grammatical structures, sentence lengths and types, and connecting words.",
+      "cite": "19 TAC §120.20(d)(2)(C)"
+    },
+    {
+      "id": "120.20:2D",
+      "code": "ELPS 2D",
+      "band": "K-3",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "speak using appropriate register to convey a message during formal and informal classroom interactions with accuracy and fluency;",
+      "iwill": "I will speak using appropriate register to convey a message during formal and informal classroom interactions with accuracy and fluency.",
+      "cite": "19 TAC §120.20(d)(2)(D)"
+    },
+    {
+      "id": "120.20:2E",
+      "code": "ELPS 2E",
+      "band": "K-3",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "narrate, describe, or explain information or persuade orally with increasing specificity and detail during formal and informal classroom interactions; and",
+      "iwill": "I will narrate, describe, or explain information or persuade orally with increasing specificity and detail during formal and informal classroom interactions.",
+      "cite": "19 TAC §120.20(d)(2)(E)"
+    },
+    {
+      "id": "120.20:2F",
+      "code": "ELPS 2F",
+      "band": "K-3",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "restate, ask questions about, or respond to information during formal and informal classroom interactions.",
+      "iwill": "I will restate, ask questions about, or respond to information during formal and informal classroom interactions.",
+      "cite": "19 TAC §120.20(d)(2)(F)"
+    },
+    {
+      "id": "120.20:3A",
+      "code": "ELPS 3A",
+      "band": "K-3",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "demonstrate awareness of print concepts and directionality of reading as left to right and top to bottom;",
+      "iwill": "I will demonstrate awareness of print concepts and directionality of reading as left to right and top to bottom.",
+      "cite": "19 TAC §120.20(d)(3)(A)"
+    },
+    {
+      "id": "120.20:3B",
+      "code": "ELPS 3B",
+      "band": "K-3",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "decode words using relationships between sounds and letters;",
+      "iwill": "I will decode words using relationships between sounds and letters.",
+      "cite": "19 TAC §120.20(d)(3)(B)"
+    },
+    {
+      "id": "120.20:3C",
+      "code": "ELPS 3C",
+      "band": "K-3",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "use high-frequency words, cognates, and content-area vocabulary to comprehend written classroom materials;",
+      "iwill": "I will use high-frequency words, cognates, and content-area vocabulary to comprehend written classroom materials.",
+      "cite": "19 TAC §120.20(d)(3)(C)"
+    },
+    {
+      "id": "120.20:3D",
+      "code": "ELPS 3D",
+      "band": "K-3",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "use context to construct the meaning of figurative language such as idiomatic expressions, descriptive language, and words with multiple meanings to comprehend classroom materials;",
+      "iwill": "I will use context to construct the meaning of figurative language such as idiomatic expressions, descriptive language, and words with multiple meanings to comprehend classroom materials.",
+      "cite": "19 TAC §120.20(d)(3)(D)"
+    },
+    {
+      "id": "120.20:3E",
+      "code": "ELPS 3E",
+      "band": "K-3",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "use pre-reading strategies, including previewing text features, connecting to prior knowledge, organizing ideas, and making predictions, to develop comprehension;",
+      "iwill": "I will use pre-reading strategies, including previewing text features, connecting to prior knowledge, organizing ideas, and making predictions, to develop comprehension.",
+      "cite": "19 TAC §120.20(d)(3)(E)"
+    },
+    {
+      "id": "120.20:3F",
+      "code": "ELPS 3F",
+      "band": "K-3",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "derive meaning from and demonstrate comprehension of content-area texts using visual, contextual, and linguistic supports;",
+      "iwill": "I will derive meaning from and demonstrate comprehension of content-area texts using visual, contextual, and linguistic supports.",
+      "cite": "19 TAC §120.20(d)(3)(F)"
+    },
+    {
+      "id": "120.20:3G",
+      "code": "ELPS 3G",
+      "band": "K-3",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "demonstrate reading comprehension of content-area texts by making connections, retelling, or responding to questions; and",
+      "iwill": "I will demonstrate reading comprehension of content-area texts by making connections, retelling, or responding to questions.",
+      "cite": "19 TAC §120.20(d)(3)(G)"
+    },
+    {
+      "id": "120.20:3H",
+      "code": "ELPS 3H",
+      "band": "K-3",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "read with fluency and demonstrate comprehension of content-area text.",
+      "iwill": "I will read with fluency and demonstrate comprehension of content-area text.",
+      "cite": "19 TAC §120.20(d)(3)(H)"
+    },
+    {
+      "id": "120.20:4A",
+      "code": "ELPS 4A",
+      "band": "K-3",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "apply relationships between sounds and letters of the English language to represent sounds when writing;",
+      "iwill": "I will apply relationships between sounds and letters of the English language to represent sounds when writing.",
+      "cite": "19 TAC §120.20(d)(4)(A)"
+    },
+    {
+      "id": "120.20:4B",
+      "code": "ELPS 4B",
+      "band": "K-3",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "spell words following conventional spelling patterns and rules;",
+      "iwill": "I will spell words following conventional spelling patterns and rules.",
+      "cite": "19 TAC §120.20(d)(4)(B)"
+    },
+    {
+      "id": "120.20:4C",
+      "code": "ELPS 4C",
+      "band": "K-3",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "write using high-frequency words and content-area vocabulary;",
+      "iwill": "I will write using high-frequency words and content-area vocabulary.",
+      "cite": "19 TAC §120.20(d)(4)(C)"
+    },
+    {
+      "id": "120.20:4D",
+      "code": "ELPS 4D",
+      "band": "K-3",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "write using a variety of grade-appropriate sentence lengths and types and connecting words;",
+      "iwill": "I will write using a variety of grade-appropriate sentence lengths and types and connecting words.",
+      "cite": "19 TAC §120.20(d)(4)(D)"
+    },
+    {
+      "id": "120.20:4E",
+      "code": "ELPS 4E",
+      "band": "K-3",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "write formal or informal text using conventions such as capitalization and punctuation and grammatical structures such as subject-verb agreement and verb tense; and",
+      "iwill": "I will write formal or informal text using conventions such as capitalization and punctuation and grammatical structures such as subject-verb agreement and verb tense.",
+      "cite": "19 TAC §120.20(d)(4)(E)"
+    },
+    {
+      "id": "120.20:4F",
+      "code": "ELPS 4F",
+      "band": "K-3",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "write to narrate, describe, explain, respond, or persuade with detail in the content areas.",
+      "iwill": "I will write to narrate, describe, explain, respond, or persuade with detail in the content areas.",
+      "cite": "19 TAC §120.20(d)(4)(F)"
+    },
+    {
+      "id": "120.21:1A",
+      "code": "ELPS 1A",
+      "band": "4-12",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "distinguish sounds and intonation patterns by responding with gestures or images, orally, or in writing;",
+      "iwill": "I will distinguish sounds and intonation patterns by responding with gestures or images, orally, or in writing.",
+      "cite": "19 TAC §120.21(d)(1)(A)"
+    },
+    {
+      "id": "120.21:1B",
+      "code": "ELPS 1B",
+      "band": "4-12",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "use contextual factors or word analysis such as cognates, Greek and Latin prefixes, suffixes, and roots to comprehend content-specific vocabulary when heard during formal and informal classroom interactions by responding with gestures or images, orally, or in writing;",
+      "iwill": "I will use contextual factors or word analysis such as cognates, Greek and Latin prefixes, suffixes, and roots to comprehend content-specific vocabulary when heard during formal and informal classroom interactions by responding with gestures or images, orally, or in writing.",
+      "cite": "19 TAC §120.21(d)(1)(B)"
+    },
+    {
+      "id": "120.21:1C",
+      "code": "ELPS 1C",
+      "band": "4-12",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "respond with accuracy to oral directions, instructions, and requests;",
+      "iwill": "I will respond with accuracy to oral directions, instructions, and requests.",
+      "cite": "19 TAC §120.21(d)(1)(C)"
+    },
+    {
+      "id": "120.21:1D",
+      "code": "ELPS 1D",
+      "band": "4-12",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "use context to construct the meaning of descriptive language, words with multiple meanings, register, and figurative language such as idiomatic expressions heard during formal and informal classroom interactions;",
+      "iwill": "I will use context to construct the meaning of descriptive language, words with multiple meanings, register, and figurative language such as idiomatic expressions heard during formal and informal classroom interactions.",
+      "cite": "19 TAC §120.21(d)(1)(D)"
+    },
+    {
+      "id": "120.21:1E",
+      "code": "ELPS 1E",
+      "band": "4-12",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "demonstrate listening comprehension from information presented orally during formal and informal classroom interactions by restating, responding, paraphrasing, summarizing, or asking for clarification or additional details; and",
+      "iwill": "I will demonstrate listening comprehension from information presented orally during formal and informal classroom interactions by restating, responding, paraphrasing, summarizing, or asking for clarification or additional details.",
+      "cite": "19 TAC §120.21(d)(1)(E)"
+    },
+    {
+      "id": "120.21:1F",
+      "code": "ELPS 1F",
+      "band": "4-12",
+      "domain": "listening",
+      "domainLabel": "Listening",
+      "text": "derive meaning from a variety of auditory multimedia sources to build and reinforce concepts and language acquisition.",
+      "iwill": "I will derive meaning from a variety of auditory multimedia sources to build and reinforce concepts and language acquisition.",
+      "cite": "19 TAC §120.21(d)(1)(F)"
+    },
+    {
+      "id": "120.21:2A",
+      "code": "ELPS 2A",
+      "band": "4-12",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "pronounce words, including high-frequency words, cognates, and increasingly complex syllable types, with accuracy;",
+      "iwill": "I will pronounce words, including high-frequency words, cognates, and increasingly complex syllable types, with accuracy.",
+      "cite": "19 TAC §120.21(d)(2)(A)"
+    },
+    {
+      "id": "120.21:2B",
+      "code": "ELPS 2B",
+      "band": "4-12",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "speak using content-area vocabulary during formal and informal classroom interactions to demonstrate acquisition of new words and high-frequency words;",
+      "iwill": "I will speak using content-area vocabulary during formal and informal classroom interactions to demonstrate acquisition of new words and high-frequency words.",
+      "cite": "19 TAC §120.21(d)(2)(B)"
+    },
+    {
+      "id": "120.21:2C",
+      "code": "ELPS 2C",
+      "band": "4-12",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "speak using a variety of language and grammatical structures, sentence lengths and types, and transition words;",
+      "iwill": "I will speak using a variety of language and grammatical structures, sentence lengths and types, and transition words.",
+      "cite": "19 TAC §120.21(d)(2)(C)"
+    },
+    {
+      "id": "120.21:2D",
+      "code": "ELPS 2D",
+      "band": "4-12",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "speak using appropriate register to convey a message during formal and informal classroom interactions with accuracy and fluency;",
+      "iwill": "I will speak using appropriate register to convey a message during formal and informal classroom interactions with accuracy and fluency.",
+      "cite": "19 TAC §120.21(d)(2)(D)"
+    },
+    {
+      "id": "120.21:2E",
+      "code": "ELPS 2E",
+      "band": "4-12",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "narrate, describe, explain, justify, discuss, elaborate, or evaluate orally with increasing specificity and detail in academic context or discourse; and",
+      "iwill": "I will narrate, describe, explain, justify, discuss, elaborate, or evaluate orally with increasing specificity and detail in academic context or discourse.",
+      "cite": "19 TAC §120.21(d)(2)(E)"
+    },
+    {
+      "id": "120.21:2F",
+      "code": "ELPS 2F",
+      "band": "4-12",
+      "domain": "speaking",
+      "domainLabel": "Speaking",
+      "text": "restate, ask questions about, or respond to information during formal and informal classroom interactions.",
+      "iwill": "I will restate, ask questions about, or respond to information during formal and informal classroom interactions.",
+      "cite": "19 TAC §120.21(d)(2)(F)"
+    },
+    {
+      "id": "120.21:3A",
+      "code": "ELPS 3A",
+      "band": "4-12",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "demonstrate awareness of print concepts and directionality of reading as left to right and top to bottom;",
+      "iwill": "I will demonstrate awareness of print concepts and directionality of reading as left to right and top to bottom.",
+      "cite": "19 TAC §120.21(d)(3)(A)"
+    },
+    {
+      "id": "120.21:3B",
+      "code": "ELPS 3B",
+      "band": "4-12",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "decode words using the relationships between sounds and letters and identify syllable patterns, cognates, affixes, roots, or base words;",
+      "iwill": "I will decode words using the relationships between sounds and letters and identify syllable patterns, cognates, affixes, roots, or base words.",
+      "cite": "19 TAC §120.21(d)(3)(B)"
+    },
+    {
+      "id": "120.21:3C",
+      "code": "ELPS 3C",
+      "band": "4-12",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "use high-frequency words, contextual factors, and word analysis such as Greek and Latin prefixes, suffixes, and roots and cognates to comprehend content-area vocabulary in text;",
+      "iwill": "I will use high-frequency words, contextual factors, and word analysis such as Greek and Latin prefixes, suffixes, and roots and cognates to comprehend content-area vocabulary in text.",
+      "cite": "19 TAC §120.21(d)(3)(C)"
+    },
+    {
+      "id": "120.21:3D",
+      "code": "ELPS 3D",
+      "band": "4-12",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "use context to construct the meaning of figurative language such as idiomatic expressions, descriptive language, and words with multiple meanings to comprehend a variety of text;",
+      "iwill": "I will use context to construct the meaning of figurative language such as idiomatic expressions, descriptive language, and words with multiple meanings to comprehend a variety of text.",
+      "cite": "19 TAC §120.21(d)(3)(D)"
+    },
+    {
+      "id": "120.21:3E",
+      "code": "ELPS 3E",
+      "band": "4-12",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "use pre-reading strategies, including previewing the text features, connecting to prior knowledge, organizing ideas, and making predictions, to develop comprehension;",
+      "iwill": "I will use pre-reading strategies, including previewing the text features, connecting to prior knowledge, organizing ideas, and making predictions, to develop comprehension.",
+      "cite": "19 TAC §120.21(d)(3)(E)"
+    },
+    {
+      "id": "120.21:3F",
+      "code": "ELPS 3F",
+      "band": "4-12",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "derive meaning from and demonstrate comprehension of content-area texts using visual, contextual, and linguistic supports;",
+      "iwill": "I will derive meaning from and demonstrate comprehension of content-area texts using visual, contextual, and linguistic supports.",
+      "cite": "19 TAC §120.21(d)(3)(F)"
+    },
+    {
+      "id": "120.21:3G",
+      "code": "ELPS 3G",
+      "band": "4-12",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "demonstrate reading comprehension of content-area texts by retelling, paraphrasing, summarizing, and responding to questions; and",
+      "iwill": "I will demonstrate reading comprehension of content-area texts by retelling, paraphrasing, summarizing, and responding to questions.",
+      "cite": "19 TAC §120.21(d)(3)(G)"
+    },
+    {
+      "id": "120.21:3H",
+      "code": "ELPS 3H",
+      "band": "4-12",
+      "domain": "reading",
+      "domainLabel": "Reading",
+      "text": "read with fluency and prosody and demonstrate comprehension of content-area text.",
+      "iwill": "I will read with fluency and prosody and demonstrate comprehension of content-area text.",
+      "cite": "19 TAC §120.21(d)(3)(H)"
+    },
+    {
+      "id": "120.21:4A",
+      "code": "ELPS 4A",
+      "band": "4-12",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "apply relationships between sounds and letters of the English language to represent sounds when writing;",
+      "iwill": "I will apply relationships between sounds and letters of the English language to represent sounds when writing.",
+      "cite": "19 TAC §120.21(d)(4)(A)"
+    },
+    {
+      "id": "120.21:4B",
+      "code": "ELPS 4B",
+      "band": "4-12",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "write text following conventional spelling patterns and rules;",
+      "iwill": "I will write text following conventional spelling patterns and rules.",
+      "cite": "19 TAC §120.21(d)(4)(B)"
+    },
+    {
+      "id": "120.21:4C",
+      "code": "ELPS 4C",
+      "band": "4-12",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "write using a combination of high-frequency words and content-area vocabulary;",
+      "iwill": "I will write using a combination of high-frequency words and content-area vocabulary.",
+      "cite": "19 TAC §120.21(d)(4)(C)"
+    },
+    {
+      "id": "120.21:4D",
+      "code": "ELPS 4D",
+      "band": "4-12",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "write content-area texts using a variety of sentence lengths and types and transition words;",
+      "iwill": "I will write content-area texts using a variety of sentence lengths and types and transition words.",
+      "cite": "19 TAC §120.21(d)(4)(D)"
+    },
+    {
+      "id": "120.21:4E",
+      "code": "ELPS 4E",
+      "band": "4-12",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "write content-area specific text using conventions such as capitalization, punctuation, and abbreviations and grammatical structures such as subject-verb agreement, verb tense, possessive case, and contractions; and",
+      "iwill": "I will write content-area specific text using conventions such as capitalization, punctuation, and abbreviations and grammatical structures such as subject-verb agreement, verb tense, possessive case, and contractions.",
+      "cite": "19 TAC §120.21(d)(4)(E)"
+    },
+    {
+      "id": "120.21:4F",
+      "code": "ELPS 4F",
+      "band": "4-12",
+      "domain": "writing",
+      "domainLabel": "Writing",
+      "text": "write to narrate, describe, explain, respond, or justify with supporting details and evidence using appropriate content, style, register, and conventions for specific purpose and audience.",
+      "iwill": "I will write to narrate, describe, explain, respond, or justify with supporting details and evidence using appropriate content, style, register, and conventions for specific purpose and audience.",
+      "cite": "19 TAC §120.21(d)(4)(F)"
+    }
+  ],
+  "levels": [
+    {
+      "level": "preProduction",
+      "summary": "The pre-production level, also known as the silent period, is the early stage of English language acquisition when receptive language is developing. Students develop comprehension when highly scaffolded instruction and linguistic support are provided. Student responses are mostly non-verbal.",
+      "cite": "19 TAC §§120.20(e)(1)(A) and 120.21(e)(1)(A)"
+    },
+    {
+      "level": "beginning",
+      "summary": "The beginning level is characterized by speech emergence (expressive language) using one word or two-to-three-word phrases. Students at this level require highly scaffolded instruction and linguistic support. Students at this level begin to consistently use present tense verbs and repeat keywords and familiar phrases when engaging in formal and informal interactions.",
+      "cite": "19 TAC §§120.20(e)(1)(B) and 120.21(e)(1)(B)"
+    },
+    {
+      "level": "intermediate",
+      "summary": "The intermediate level is characterized by the ability to use receptive and expressive language with demonstrated literal comprehension. Students at this level need moderately scaffolded instruction and linguistic support. Additional visual and linguistic support is needed to understand unfamiliar or abstract concepts such as figurative language, humor, and cultural or societal references. Students at this level begin to consistently use short phrases and simple sentences or ask short questions to demonstrate comprehension during formal and informal interactions.",
+      "cite": "19 TAC §§120.20(e)(1)(C) and 120.21(e)(1)(C)"
+    },
+    {
+      "level": "highIntermediate",
+      "summary": "Students at the high intermediate level begin to consistently use a variety of sentence types, express opinions, share thoughts, and ask for clarification. Students at this level have an increased level of literal and abstract comprehension. Students may need minimal scaffolded instruction and linguistic support to engage in formal and informal classroom interactions.",
+      "cite": "19 TAC §§120.20(e)(1)(D) and 120.21(e)(1)(D)"
+    },
+    {
+      "level": "advanced",
+      "summary": "The advanced level is characterized by the ability of students to engage in formal and informal classroom interactions with little to no linguistic support. Students at this level engage in discourse using content-area vocabulary and a variety of grammatical structures with increasing accuracy.",
+      "cite": "19 TAC §§120.20(e)(1)(E) and 120.21(e)(1)(E)"
+    }
+  ],
+  "plds": [
+    {
+      "domain": "listening",
+      "band": "K-3",
+      "level": "preProduction",
+      "summary": "The pre-production level, also known as the silent period, is the early stage of English language acquisition when receptive language is developing. Students develop comprehension when highly scaffolded instruction and linguistic support are provided. Student responses are mostly non-verbal.",
+      "bullets": [
+        "recognize and mimic differences in sounds and sound patterns",
+        "match pre-taught content-area vocabulary presented orally with images or print",
+        "follow simple oral directions by observing and imitating others"
+      ],
+      "cite": "19 TAC §120.20(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=1"
+    },
+    {
+      "domain": "listening",
+      "band": "K-3",
+      "level": "beginning",
+      "summary": "The beginning level is characterized by speech emergence (expressive language) using one word or two-to-three-word phrases. Students at this level require highly scaffolded instruction and linguistic support. Students at this level begin to consistently use present tense verbs and repeat keywords and familiar phrases when engaging in formal and informal interactions.",
+      "bullets": [
+        "recognize and mimic differences in sounds and intonation",
+        "use pictorial models to understand spoken content-area vocabulary",
+        "follow simple oral directions with the support of repeated instructions or visual supports"
+      ],
+      "cite": "19 TAC §120.20(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=1"
+    },
+    {
+      "domain": "listening",
+      "band": "K-3",
+      "level": "intermediate",
+      "summary": "The intermediate level is characterized by the ability to use receptive and expressive language with demonstrated literal comprehension. Students at this level need moderately scaffolded instruction and linguistic support. Additional visual and linguistic support is needed to understand unfamiliar or abstract concepts such as figurative language, humor, and cultural or societal references. Students at this level begin to consistently use short phrases and simple sentences or ask short questions to demonstrate comprehension during formal and informal interactions.",
+      "bullets": [
+        "identify when sounds or intonation are changed within spoken words",
+        "use explicitly taught content-area vocabulary to comprehend oral classroom instruction and interactions",
+        "follow multi-step oral directions with repetition or instructions in familiar contexts"
+      ],
+      "cite": "19 TAC §120.20(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=1"
+    },
+    {
+      "domain": "listening",
+      "band": "K-3",
+      "level": "highIntermediate",
+      "summary": "Students at the high intermediate level begin to consistently use a variety of sentence types, express opinions, share thoughts, and ask for clarification. Students at this level have an increased level of literal and abstract comprehension. Students may need minimal scaffolded instruction and linguistic support to engage in formal and informal classroom interactions.",
+      "bullets": [
+        "recognize sounds or intonation in familiar multisyllabic words",
+        "demonstrate comprehension of familiar content-area vocabulary heard in the classroom by responding orally or in writing with increasing accuracy",
+        "follow multi-step oral directions in familiar and unfamiliar contexts with increasing accuracy"
+      ],
+      "cite": "19 TAC §120.20(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=1"
+    },
+    {
+      "domain": "listening",
+      "band": "K-3",
+      "level": "advanced",
+      "summary": "The advanced level is characterized by the ability of students to engage in formal and informal classroom interactions with little to no linguistic support. Students at this level engage in discourse using content-area vocabulary and a variety of grammatical structures with increasing accuracy.",
+      "bullets": [
+        "recognize sounds or intonation in familiar and unfamiliar, newly acquired multisyllabic words within complex discourse",
+        "demonstrate comprehension of familiar and unfamiliar content-area vocabulary heard in the classroom by responding orally or in writing with accuracy",
+        "follow or restate multi-step oral directions in unfamiliar contexts with accuracy"
+      ],
+      "cite": "19 TAC §120.20(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=1"
+    },
+    {
+      "domain": "speaking",
+      "band": "K-3",
+      "level": "preProduction",
+      "summary": "The pre-production level, also known as the silent period, is the early stage of English language acquisition when receptive language is developing. Students develop comprehension when highly scaffolded instruction and linguistic support are provided. Student responses are mostly non-verbal.",
+      "bullets": [
+        "imitate English pronunciation, sounds, and words",
+        "mimic classmates or teachers with sounds and actions",
+        "recite modeled content-area words, including cognates"
+      ],
+      "cite": "19 TAC §120.20(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=7"
+    },
+    {
+      "domain": "speaking",
+      "band": "K-3",
+      "level": "beginning",
+      "summary": "The beginning level is characterized by speech emergence (expressive language) using one word or two-to-three-word phrases. Students at this level require highly scaffolded instruction and linguistic support. Students at this level begin to consistently use present tense verbs and repeat keywords and familiar phrases when engaging in formal and informal interactions.",
+      "bullets": [
+        "produce some sounds and words with accuracy",
+        "name familiar objects used in everyday routines and activities",
+        "recite high-frequency, content-area words, including cognates"
+      ],
+      "cite": "19 TAC §120.20(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=7"
+    },
+    {
+      "domain": "speaking",
+      "band": "K-3",
+      "level": "intermediate",
+      "summary": "The intermediate level is characterized by the ability to use receptive and expressive language with demonstrated literal comprehension. Students at this level need moderately scaffolded instruction and linguistic support. Additional visual and linguistic support is needed to understand unfamiliar or abstract concepts such as figurative language, humor, and cultural or societal references. Students at this level begin to consistently use short phrases and simple sentences or ask short questions to demonstrate comprehension during formal and informal interactions.",
+      "bullets": [
+        "produce some sounds, words, and phrases with accuracy and fluency",
+        "participate in conversations and classroom interactions using phrases to express simple, original messages",
+        "speak using high-frequency, content-area words in simple phrases with support from cognates"
+      ],
+      "cite": "19 TAC §120.20(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=7"
+    },
+    {
+      "domain": "speaking",
+      "band": "K-3",
+      "level": "highIntermediate",
+      "summary": "Students at the high intermediate level begin to consistently use a variety of sentence types, express opinions, share thoughts, and ask for clarification. Students at this level have an increased level of literal and abstract comprehension. Students may need minimal scaffolded instruction and linguistic support to engage in formal and informal classroom interactions.",
+      "bullets": [
+        "produce sounds, words, and phrases with increasing accuracy and fluency",
+        "participate in conversations and classroom interactions using simple sentences and content-area vocabulary to describe familiar academic topics",
+        "speak using content-area vocabulary in simple sentences with support from cognates and Greek and Latin prefixes, suffixes, and roots"
+      ],
+      "cite": "19 TAC §120.20(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=7"
+    },
+    {
+      "domain": "speaking",
+      "band": "K-3",
+      "level": "advanced",
+      "summary": "The advanced level is characterized by the ability of students to engage in formal and informal classroom interactions with little to no linguistic support. Students at this level engage in discourse using content-area vocabulary and a variety of grammatical structures with increasing accuracy.",
+      "bullets": [
+        "produce sounds, words, phrases, and sentences with accuracy and fluency",
+        "engage in elaborate discussions on familiar and unfamiliar topics using content-area vocabulary",
+        "speak using content-area vocabulary with increasingly complex sentences with support from cognates"
+      ],
+      "cite": "19 TAC §120.20(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=7"
+    },
+    {
+      "domain": "reading",
+      "band": "K-3",
+      "level": "preProduction",
+      "summary": "The pre-production level, also known as the silent period, is the early stage of English language acquisition when receptive language is developing. Students develop comprehension when highly scaffolded instruction and linguistic support are provided. Student responses are mostly non-verbal.",
+      "bullets": [
+        "match pre-taught content-area vocabulary with images and concepts found in text",
+        "imitate pre-reading strategies to preview text such as noticing text features, asking simple questions, or making predictions using primary language or nonverbal responses when prompted",
+        "use text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to identify some familiar words"
+      ],
+      "cite": "19 TAC §120.20(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=13"
+    },
+    {
+      "domain": "reading",
+      "band": "K-3",
+      "level": "beginning",
+      "summary": "The beginning level is characterized by speech emergence (expressive language) using one word or two-to-three-word phrases. Students at this level require highly scaffolded instruction and linguistic support. Students at this level begin to consistently use present tense verbs and repeat keywords and familiar phrases when engaging in formal and informal interactions.",
+      "bullets": [
+        "use pictorial models or cognates to understand content-area vocabulary found in text",
+        "preview the text using pre-reading strategies such as noticing text features, asking simple questions, or making predictions about the text using a combination of English and primary language when prompted",
+        "use context or text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to clarify word meanings or identify some relevant key information"
+      ],
+      "cite": "19 TAC §120.20(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=13"
+    },
+    {
+      "domain": "reading",
+      "band": "K-3",
+      "level": "intermediate",
+      "summary": "The intermediate level is characterized by the ability to use receptive and expressive language with demonstrated literal comprehension. Students at this level need moderately scaffolded instruction and linguistic support. Additional visual and linguistic support is needed to understand unfamiliar or abstract concepts such as figurative language, humor, and cultural or societal references. Students at this level begin to consistently use short phrases and simple sentences or ask short questions to demonstrate comprehension during formal and informal interactions.",
+      "bullets": [
+        "use explicitly taught content-area vocabulary or cognates to comprehend text",
+        "preview the text using pre-reading strategies such as noticing text features, asking simple questions, or making predictions about the text when prompted",
+        "use context and text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to clarify unfamiliar word meanings or identify some relevant key information"
+      ],
+      "cite": "19 TAC §120.20(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=13"
+    },
+    {
+      "domain": "reading",
+      "band": "K-3",
+      "level": "highIntermediate",
+      "summary": "Students at the high intermediate level begin to consistently use a variety of sentence types, express opinions, share thoughts, and ask for clarification. Students at this level have an increased level of literal and abstract comprehension. Students may need minimal scaffolded instruction and linguistic support to engage in formal and informal classroom interactions.",
+      "bullets": [
+        "demonstrate comprehension of familiar content-area concepts found in text by responding orally or in writing using key vocabulary with increasing accuracy",
+        "preview the text using pre-reading strategies such as noticing text features, asking questions, or making predictions about the text with increasing independence",
+        "use context and text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to clarify unfamiliar word meanings or distinguish relevant key information"
+      ],
+      "cite": "19 TAC §120.20(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=13"
+    },
+    {
+      "domain": "reading",
+      "band": "K-3",
+      "level": "advanced",
+      "summary": "The advanced level is characterized by the ability of students to engage in formal and informal classroom interactions with little to no linguistic support. Students at this level engage in discourse using content-area vocabulary and a variety of grammatical structures with increasing accuracy.",
+      "bullets": [
+        "demonstrate comprehension of familiar and unfamiliar content-area concepts found in text by responding orally or in writing using key vocabulary with accuracy",
+        "preview the text using pre-reading strategies such as noticing text features, asking questions, or making predictions about the text independently",
+        "use context and text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to clarify unfamiliar word meanings and evaluate relevant key information"
+      ],
+      "cite": "19 TAC §120.20(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=13"
+    },
+    {
+      "domain": "writing",
+      "band": "K-3",
+      "level": "preProduction",
+      "summary": "The pre-production level, also known as the silent period, is the early stage of English language acquisition when receptive language is developing. Students develop comprehension when highly scaffolded instruction and linguistic support are provided. Student responses are mostly non-verbal.",
+      "bullets": [
+        "scribble, draw pictures, and copy words to connect oral language to print",
+        "illustrate or copy print to show understanding of content-area vocabulary in either primary language or English",
+        "copy words following capitalization and punctuation conventions"
+      ],
+      "cite": "19 TAC §120.20(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=19"
+    },
+    {
+      "domain": "writing",
+      "band": "K-3",
+      "level": "beginning",
+      "summary": "The beginning level is characterized by speech emergence (expressive language) using one word or two-to-three-word phrases. Students at this level require highly scaffolded instruction and linguistic support. Students at this level begin to consistently use present tense verbs and repeat keywords and familiar phrases when engaging in formal and informal interactions.",
+      "bullets": [
+        "match sounds in words to write phonetically spelled words",
+        "write using a combination of primary language and English high-frequency words to show understanding of content-area vocabulary",
+        "write words that use uppercase and lowercase letters, including personal information such as first and last names"
+      ],
+      "cite": "19 TAC §120.20(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=19"
+    },
+    {
+      "domain": "writing",
+      "band": "K-3",
+      "level": "intermediate",
+      "summary": "The intermediate level is characterized by the ability to use receptive and expressive language with demonstrated literal comprehension. Students at this level need moderately scaffolded instruction and linguistic support. Additional visual and linguistic support is needed to understand unfamiliar or abstract concepts such as figurative language, humor, and cultural or societal references. Students at this level begin to consistently use short phrases and simple sentences or ask short questions to demonstrate comprehension during formal and informal interactions.",
+      "bullets": [
+        "match sounds to letters or combinations of letters to spell with increasing accuracy; write phrases that may include invented spelling",
+        "write phrases by using high-frequency words, cognates, or content-area vocabulary",
+        "write phrases using standard English conventions"
+      ],
+      "cite": "19 TAC §120.20(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=19"
+    },
+    {
+      "domain": "writing",
+      "band": "K-3",
+      "level": "highIntermediate",
+      "summary": "Students at the high intermediate level begin to consistently use a variety of sentence types, express opinions, share thoughts, and ask for clarification. Students at this level have an increased level of literal and abstract comprehension. Students may need minimal scaffolded instruction and linguistic support to engage in formal and informal classroom interactions.",
+      "bullets": [
+        "write words by sounding out phonemes or letter clusters",
+        "write sentences by using high-frequency words, cognates, and content-area vocabulary with increasing accuracy",
+        "write sentences using standard English conventions with increasing accuracy"
+      ],
+      "cite": "19 TAC §120.20(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=19"
+    },
+    {
+      "domain": "writing",
+      "band": "K-3",
+      "level": "advanced",
+      "summary": "The advanced level is characterized by the ability of students to engage in formal and informal classroom interactions with little to no linguistic support. Students at this level engage in discourse using content-area vocabulary and a variety of grammatical structures with increasing accuracy.",
+      "bullets": [
+        "write words by sounding out phonemes or letter clusters with increasing accuracy",
+        "write sentences using content-area vocabulary with accuracy; write sentences using content-compatible academic terms such as observe, infer, and predict",
+        "write a variety of sentence types using standard English conventions with increasing accuracy"
+      ],
+      "cite": "19 TAC §120.20(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf#page=19"
+    },
+    {
+      "domain": "listening",
+      "band": "4-12",
+      "level": "preProduction",
+      "summary": "The pre-production level, also known as the silent period, is the early stage of English language acquisition when receptive language is developing. Students develop comprehension when highly scaffolded instruction and linguistic support are provided. Student responses are mostly non-verbal.",
+      "bullets": [
+        "recognize and mimic differences in sounds and sound patterns",
+        "match pre-taught content-area vocabulary presented orally with concepts, images, and print",
+        "follow simple oral directions by observing and imitating others"
+      ],
+      "cite": "19 TAC §120.21(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=1"
+    },
+    {
+      "domain": "listening",
+      "band": "4-12",
+      "level": "beginning",
+      "summary": "The beginning level is characterized by speech emergence (expressive language) using one word or two-to-three-word phrases. Students at this level require highly scaffolded instruction and linguistic support. Students at this level begin to consistently use present tense verbs and repeat keywords and familiar phrases when engaging in formal and informal interactions.",
+      "bullets": [
+        "recognize and mimic differences in sounds and intonation",
+        "use pictorial models, cognates, or Greek and Latin prefixes, suffixes, or roots to understand spoken content-area vocabulary",
+        "follow simple oral directions with the support of repeated instructions or visual supports"
+      ],
+      "cite": "19 TAC §120.21(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=1"
+    },
+    {
+      "domain": "listening",
+      "band": "4-12",
+      "level": "intermediate",
+      "summary": "The intermediate level is characterized by the ability to use receptive and expressive language with demonstrated literal comprehension. Students at this level need moderately scaffolded instruction and linguistic support. Additional visual and linguistic support is needed to understand unfamiliar or abstract concepts such as figurative language, humor, and cultural or societal references. Students at this level begin to consistently use short phrases and simple sentences or ask short questions to demonstrate comprehension during formal and informal interactions.",
+      "bullets": [
+        "identify when sounds or intonation are changed within spoken words",
+        "use explicitly taught content-area vocabulary, cognates, or Greek and Latin prefixes, suffixes, or roots to comprehend oral classroom instruction and interactions",
+        "follow multi-step oral directions with repetition or instructions in familiar contexts"
+      ],
+      "cite": "19 TAC §120.21(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=1"
+    },
+    {
+      "domain": "listening",
+      "band": "4-12",
+      "level": "highIntermediate",
+      "summary": "Students at the high intermediate level begin to consistently use a variety of sentence types, express opinions, share thoughts, and ask for clarification. Students at this level have an increased level of literal and abstract comprehension. Students may need minimal scaffolded instruction and linguistic support to engage in formal and informal classroom interactions.",
+      "bullets": [
+        "recognize sounds or intonation in familiar multisyllabic words",
+        "demonstrate comprehension of familiar content-area vocabulary heard in the classroom by responding orally or in writing with increasing accuracy",
+        "follow multi-step oral directions by identifying key details, deadlines, requirements, or expectations in familiar and unfamiliar contexts with increasing accuracy"
+      ],
+      "cite": "19 TAC §120.21(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=1"
+    },
+    {
+      "domain": "listening",
+      "band": "4-12",
+      "level": "advanced",
+      "summary": "The advanced level is characterized by the ability of students to engage in formal and informal classroom interactions with little to no linguistic support. Students at this level engage in discourse using content-area vocabulary and a variety of grammatical structures with increasing accuracy.",
+      "bullets": [
+        "recognize sounds or intonation in familiar and unfamiliar newly acquired multisyllabic words within complex discourse",
+        "demonstrate comprehension of familiar and unfamiliar content-area vocabulary heard in the classroom by responding orally or in writing with accuracy",
+        "follow or restate multi-step oral directions by identifying key details, deadlines, requirements, or expectations in unfamiliar contexts with accuracy"
+      ],
+      "cite": "19 TAC §120.21(e)(2), listening: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=1"
+    },
+    {
+      "domain": "speaking",
+      "band": "4-12",
+      "level": "preProduction",
+      "summary": "The pre-production level, also known as the silent period, is the early stage of English language acquisition when receptive language is developing. Students develop comprehension when highly scaffolded instruction and linguistic support are provided. Student responses are mostly non-verbal.",
+      "bullets": [
+        "imitate English pronunciation, sounds, and words",
+        "repeat high-frequency question words",
+        "recite modeled content-area words, including cognates"
+      ],
+      "cite": "19 TAC §120.21(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=6"
+    },
+    {
+      "domain": "speaking",
+      "band": "4-12",
+      "level": "beginning",
+      "summary": "The beginning level is characterized by speech emergence (expressive language) using one word or two-to-three-word phrases. Students at this level require highly scaffolded instruction and linguistic support. Students at this level begin to consistently use present tense verbs and repeat keywords and familiar phrases when engaging in formal and informal interactions.",
+      "bullets": [
+        "produce some sounds and words with accuracy",
+        "speak in single word and short phrases of practiced or memorized words for basic communication during formal and informal classroom interactions",
+        "recite high-frequency, content-area words, including cognates and Greek and Latin prefixes, suffixes, and roots"
+      ],
+      "cite": "19 TAC §120.21(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=6"
+    },
+    {
+      "domain": "speaking",
+      "band": "4-12",
+      "level": "intermediate",
+      "summary": "The intermediate level is characterized by the ability to use receptive and expressive language with demonstrated literal comprehension. Students at this level need moderately scaffolded instruction and linguistic support. Additional visual and linguistic support is needed to understand unfamiliar or abstract concepts such as figurative language, humor, and cultural or societal references. Students at this level begin to consistently use short phrases and simple sentences or ask short questions to demonstrate comprehension during formal and informal interactions.",
+      "bullets": [
+        "produce some sounds, words, and phrases with accuracy and fluency",
+        "speak in phrases using some high-frequency vocabulary, including key words and expressions needed for basic communication during formal and informal classroom interactions",
+        "speak in simple phrases using high-frequency, content-area words with support from cognates and Greek and Latin prefixes, suffixes, and roots"
+      ],
+      "cite": "19 TAC §120.21(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=6"
+    },
+    {
+      "domain": "speaking",
+      "band": "4-12",
+      "level": "highIntermediate",
+      "summary": "Students at the high intermediate level begin to consistently use a variety of sentence types, express opinions, share thoughts, and ask for clarification. Students at this level have an increased level of literal and abstract comprehension. Students may need minimal scaffolded instruction and linguistic support to engage in formal and informal classroom interactions.",
+      "bullets": [
+        "produce sounds, words, and phrases with increasing accuracy and fluency",
+        "speak in sentences using some high-frequency vocabulary, including key words and expressions needed for communication during formal and informal classroom interactions",
+        "speak in simple sentences using content-area vocabulary with support from cognates and Greek and Latin prefixes, suffixes, and roots"
+      ],
+      "cite": "19 TAC §120.21(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=6"
+    },
+    {
+      "domain": "speaking",
+      "band": "4-12",
+      "level": "advanced",
+      "summary": "The advanced level is characterized by the ability of students to engage in formal and informal classroom interactions with little to no linguistic support. Students at this level engage in discourse using content-area vocabulary and a variety of grammatical structures with increasing accuracy.",
+      "bullets": [
+        "produce sounds, words, phrases, and sentences with accuracy and fluency",
+        "share information and ask content-relevant questions using concrete and abstract words during formal and informal classroom interactions",
+        "speak in increasingly complex sentences using content-area vocabulary with support from cognates and Greek and Latin prefixes, suffixes, and roots"
+      ],
+      "cite": "19 TAC §120.21(e)(2), speaking: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=6"
+    },
+    {
+      "domain": "reading",
+      "band": "4-12",
+      "level": "preProduction",
+      "summary": "The pre-production level, also known as the silent period, is the early stage of English language acquisition when receptive language is developing. Students develop comprehension when highly scaffolded instruction and linguistic support are provided. Student responses are mostly non-verbal.",
+      "bullets": [
+        "match pre-taught content-area vocabulary with images and concepts found in text",
+        "imitate pre-reading strategies to preview text such as noticing text features, asking simple questions, or making predictions using primary language or nonverbal responses when prompted",
+        "use text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to identify some familiar words"
+      ],
+      "cite": "19 TAC §120.21(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=12"
+    },
+    {
+      "domain": "reading",
+      "band": "4-12",
+      "level": "beginning",
+      "summary": "The beginning level is characterized by speech emergence (expressive language) using one word or two-to-three-word phrases. Students at this level require highly scaffolded instruction and linguistic support. Students at this level begin to consistently use present tense verbs and repeat keywords and familiar phrases when engaging in formal and informal interactions.",
+      "bullets": [
+        "use pictorial models; cognates or Greek and Latin prefixes, suffices, affixes, or roots to understand content-area vocabulary found in text",
+        "preview the text using pre-reading strategies, including asking simple questions and making predictions about the text with a combination of primary language and English when prompted",
+        "use context or text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to clarify word meanings or identify some relevant key information"
+      ],
+      "cite": "19 TAC §120.21(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=12"
+    },
+    {
+      "domain": "reading",
+      "band": "4-12",
+      "level": "intermediate",
+      "summary": "The intermediate level is characterized by the ability to use receptive and expressive language with demonstrated literal comprehension. Students at this level need moderately scaffolded instruction and linguistic support. Additional visual and linguistic support is needed to understand unfamiliar or abstract concepts such as figurative language, humor, and cultural or societal references. Students at this level begin to consistently use short phrases and simple sentences or ask short questions to demonstrate comprehension during formal and informal interactions.",
+      "bullets": [
+        "use explicitly taught content-area vocabulary; cognates, Greek and Latin prefixes, suffixes, or roots to comprehend text",
+        "preview the text using pre-reading strategies, including asking simple questions and making predictions about the text when prompted",
+        "use context and text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to clarify unfamiliar word meanings or identify some relevant key information"
+      ],
+      "cite": "19 TAC §120.21(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=12"
+    },
+    {
+      "domain": "reading",
+      "band": "4-12",
+      "level": "highIntermediate",
+      "summary": "Students at the high intermediate level begin to consistently use a variety of sentence types, express opinions, share thoughts, and ask for clarification. Students at this level have an increased level of literal and abstract comprehension. Students may need minimal scaffolded instruction and linguistic support to engage in formal and informal classroom interactions.",
+      "bullets": [
+        "demonstrate comprehension of familiar content-area concepts found in text by responding orally or in writing using key vocabulary with increasing accuracy",
+        "preview the text using pre-reading strategies, including asking questions and making predictions about the text with increasing independence",
+        "use context and text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to clarify unfamiliar word meanings or distinguish relevant key information"
+      ],
+      "cite": "19 TAC §120.21(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=12"
+    },
+    {
+      "domain": "reading",
+      "band": "4-12",
+      "level": "advanced",
+      "summary": "The advanced level is characterized by the ability of students to engage in formal and informal classroom interactions with little to no linguistic support. Students at this level engage in discourse using content-area vocabulary and a variety of grammatical structures with increasing accuracy.",
+      "bullets": [
+        "demonstrate comprehension of familiar and unfamiliar content-area concepts found in text by responding orally or in writing using key vocabulary with accuracy",
+        "preview the text using pre-reading strategies, including asking questions and making predictions about the text independently",
+        "use context and text features such as illustrations, graphs, charts, examples, and bold/italicized print in content-area text to clarify unfamiliar word meanings and evaluate relevant key information"
+      ],
+      "cite": "19 TAC §120.21(e)(2), reading: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=12"
+    },
+    {
+      "domain": "writing",
+      "band": "4-12",
+      "level": "preProduction",
+      "summary": "The pre-production level, also known as the silent period, is the early stage of English language acquisition when receptive language is developing. Students develop comprehension when highly scaffolded instruction and linguistic support are provided. Student responses are mostly non-verbal.",
+      "bullets": [
+        "draw pictures and copy words to connect oral language to print",
+        "illustrate or copy print to show understanding of content-area vocabulary in either primary language or English",
+        "copy words following capitalization and punctuation conventions"
+      ],
+      "cite": "19 TAC §120.21(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=18"
+    },
+    {
+      "domain": "writing",
+      "band": "4-12",
+      "level": "beginning",
+      "summary": "The beginning level is characterized by speech emergence (expressive language) using one word or two-to-three-word phrases. Students at this level require highly scaffolded instruction and linguistic support. Students at this level begin to consistently use present tense verbs and repeat keywords and familiar phrases when engaging in formal and informal interactions.",
+      "bullets": [
+        "copy to write phonetically spelled words",
+        "write using a combination of primary language and English high-frequency words to show understanding of content-area vocabulary",
+        "write words that use uppercase and lowercase letters, including personal information such as first and last names"
+      ],
+      "cite": "19 TAC §120.21(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=18"
+    },
+    {
+      "domain": "writing",
+      "band": "4-12",
+      "level": "intermediate",
+      "summary": "The intermediate level is characterized by the ability to use receptive and expressive language with demonstrated literal comprehension. Students at this level need moderately scaffolded instruction and linguistic support. Additional visual and linguistic support is needed to understand unfamiliar or abstract concepts such as figurative language, humor, and cultural or societal references. Students at this level begin to consistently use short phrases and simple sentences or ask short questions to demonstrate comprehension during formal and informal interactions.",
+      "bullets": [
+        "match sounds to letters or combinations of letters to spell with increasing accuracy; write phrases that may include invented spelling",
+        "write phrases by using high-frequency words, cognates, or content-area vocabulary",
+        "write phrases using standard English conventions"
+      ],
+      "cite": "19 TAC §120.21(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=18"
+    },
+    {
+      "domain": "writing",
+      "band": "4-12",
+      "level": "highIntermediate",
+      "summary": "Students at the high intermediate level begin to consistently use a variety of sentence types, express opinions, share thoughts, and ask for clarification. Students at this level have an increased level of literal and abstract comprehension. Students may need minimal scaffolded instruction and linguistic support to engage in formal and informal classroom interactions.",
+      "bullets": [
+        "encode words while writing and sounding out phonemes or letter clusters",
+        "write sentences using content-area vocabulary, including cognates, with increasing accuracy",
+        "write sentences using standard English conventions with increasing accuracy"
+      ],
+      "cite": "19 TAC §120.21(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=18"
+    },
+    {
+      "domain": "writing",
+      "band": "4-12",
+      "level": "advanced",
+      "summary": "The advanced level is characterized by the ability of students to engage in formal and informal classroom interactions with little to no linguistic support. Students at this level engage in discourse using content-area vocabulary and a variety of grammatical structures with increasing accuracy.",
+      "bullets": [
+        "write unfamiliar words applying syllable patterns",
+        "write sentences using content-area vocabulary with accuracy; write sentences using content-compatible academic terms such as estimate, value, and speculate",
+        "write a variety of sentence types using standard English conventions with increasing accuracy"
+      ],
+      "cite": "19 TAC §120.21(e)(2), writing: General (selected examples)",
+      "url": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf#page=18"
+    }
+  ],
+  "figureUrls": {
+    "K-3": "https://www.txel.org/media/diebknik/figure-19-tac-120-21-e-1-k-3.pdf",
+    "4-12": "https://www.txel.org/media/rwwjx23c/figure-19-tac-120-21-e-2-4-12.pdf"
+  }
+}
