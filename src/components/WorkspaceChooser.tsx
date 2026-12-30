@@ -11,6 +11,7 @@ import { useSidekick, persistedSnapshot } from "@/store/store";
 import { useSelectValue } from "@/store/hooks";
 import { WORKSPACE_PRESETS, type PresetKind } from "@/store/presets";
 import { freshSession, sharedIdOf } from "@/store/workspaceLogic";
+import { demoClassroomState } from "@/store/demoClassroom";
 import { endSession, hasLegacyData, startSession } from "@/store/persist";
 import { DEFINITIONS } from "@/widgets/definitions";
 import { Button, Modal, cx, useConfirm } from "./ui";
@@ -150,6 +151,25 @@ export function WorkspaceChooser({ mode }: { mode: "welcome" | "switch" }) {
             <a href="/privacy" className="font-bold underline">Privacy</a> · <a href="/terms" className="font-bold underline">Terms</a> ·{" "}
             <a href="/support" className="font-bold underline">Support</a>
           </p>
+          {mode === "welcome" && (
+            <p>
+              <Button
+                variant="outline"
+                size="sm"
+                disabled={busy}
+                data-testid="open-demo"
+                onClick={async () => {
+                  setBusy(true);
+                  const state = demoClassroomState(prefs);
+                  st().replaceAll(state);
+                  await startSession(persistedSnapshot());
+                  st().closeChooser();
+                }}
+              >
+                👀 Try the Demo Classroom (made-up students)
+              </Button>
+            </p>
+          )}
           {mode === "welcome" && (
             <label className="inline-flex min-h-10 cursor-pointer items-center gap-2 font-semibold text-ink">
               <input type="checkbox" className="h-5 w-5 accent-[var(--brand)]" checked={tour} onChange={(e) => setTour(e.target.checked)} />

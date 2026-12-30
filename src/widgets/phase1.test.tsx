@@ -185,7 +185,8 @@ import Schedule from "./schedule/Schedule";
 describe("Schedule settings", () => {
   it("turns on A/B days and adds an alternate schedule and a no-school day", () => {
     const id = add("schedule", DEFINITIONS.schedule.defaultConfig());
-    render(<Schedule.Settings id={id} />);
+    const ScheduleSettings = Schedule.Settings!;
+    render(<ScheduleSettings id={id} />);
     fireEvent.click(screen.getByRole("switch", { name: /A\/B day rotation/ }));
     expect(S().widgets[id].config.ab).toMatchObject({ enabled: true });
     expect(screen.getByTestId("ab-today")).toBeInTheDocument();
@@ -194,5 +195,23 @@ describe("Schedule settings", () => {
     const addButtons = screen.getAllByRole("button", { name: /^Add$/ });
     fireEvent.click(addButtons[addButtons.length - 1]);
     expect((S().widgets[id].config.noSchool as string[]).length).toBe(1);
+  });
+});
+
+import { demoClassroomState } from "@/store/demoClassroom";
+describe("Demo Classroom", () => {
+  it("builds a made-up class with every planning and community tool filled in", () => {
+    const st = demoClassroomState(undefined, new Date(2026, 11, 2, 10, 0)); // a Wednesday, 10:00
+    expect(st.classes[0].students).toHaveLength(18);
+    expect(st.activeClassId).toBe(st.classes[0].id);
+    const types = st.workspaces[0].widgetIds.map((i) => st.widgets[i].type);
+    for (const t of ["schedule", "lessonflow", "countdown", "celebrate", "jobs", "exitticket", "packup"]) expect(types).toContain(t);
+    const sched = Object.values(st.widgets).find((w) => w.type === "schedule")!.config as never;
+    const today = todaysSchedule(sched, "2026-12-02");
+    expect(today.letter).toBe("A");
+    expect(today.periods.some((p) => p.name === "Reading")).toBe(true);
+    expect(today.periods.some((p) => p.name === "Science")).toBe(false);
+    const cel = Object.values(st.widgets).find((w) => w.type === "celebrate")!.config.byClass as Record<string, { birthdays: { month: number; day: number }[] }>;
+    expect(cel[st.classes[0].id].birthdays[0]).toMatchObject({ month: 12, day: 2 });
   });
 });

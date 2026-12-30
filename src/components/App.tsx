@@ -4,6 +4,7 @@ import { useSidekick, persistedSnapshot } from "@/store/store";
 import { answerSessionProbes, currentSessionId, loadState, markReclaim, readLocalPrefs, startSession } from "@/store/persist";
 import { createDefaultState } from "@/store/defaults";
 import { ensureAllRequired } from "@/store/workspaceLogic";
+import { demoClassroomState } from "@/store/demoClassroom";
 import { WorkspaceChooser, Walkthrough } from "./WorkspaceChooser";
 import { flush, markDirty, pauseSaving } from "@/store/autosave";
 import { useSingleWindow } from "./engines/SingleWindow";
@@ -47,7 +48,14 @@ export default function App() {
         const base = createDefaultState();
         base.prefs = { ...base.prefs, ...(readLocalPrefs() ?? {}) };
         const url = new URL(window.location.href);
-        if (url.searchParams.get("start") === "sample") {
+        if (url.searchParams.get("start") === "demo") {
+          // The Demo Classroom: a made-up class with the tools filled in, ready to explore.
+          url.searchParams.delete("start");
+          window.history.replaceState(null, "", url.toString());
+          const demo = demoClassroomState(base.prefs);
+          st.hydrate(demo, recovered ?? null);
+          await startSession(demo);
+        } else if (url.searchParams.get("start") === "sample") {
           // Sample workspace for automated tests and demos (no personal data).
           url.searchParams.delete("start");
           window.history.replaceState(null, "", url.toString());
