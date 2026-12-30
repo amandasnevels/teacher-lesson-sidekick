@@ -6,7 +6,7 @@ import { useActiveClass, useConfig } from "@/store/hooks";
 import { uid } from "@/lib/ids";
 import { TEKS_GRADES, TEKS_SUBJECTS, loadTeks, localDateKey, searchTeks, wordPattern, type TeksData, type TeksItem, type TeksSubject } from "@/lib/teks";
 import type { TaughtEntry } from "@/lib/types";
-import { ELPS_DOMAINS, LEVELS, LEVEL_STEMS, LEVEL_SUPPORTS, STEM_IDEAS, findPld, loadElps, searchElps, type ElpsData, type ElpsDomain, type ElpsItem, type PldBand, type ProficiencyLevel } from "@/lib/elps";
+import { ELPS_BANDS, ELPS_DOMAINS, LEVELS, LEGACY_LEVELS, LEVEL_STEMS, LEVEL_SUPPORTS, STEM_IDEAS, bandLabel, elpsBand, findPld, loadElps, searchElps, type ElpsData, type ElpsDomain, type ElpsItem, type PldBand, type ProficiencyLevel, type SavedProficiencyLevel } from "@/lib/elps";
 import { accentStyle } from "@/components/WidgetFrame";
 import { Button, EmptyState, Field, IconButton, Modal, Segmented, Toggle, cx, inputCls, useConfirm, usePrompt } from "@/components/ui";
 import type { WidgetModule, WidgetProps } from "../types";
@@ -22,7 +22,10 @@ export interface ICanItem {
   domain?: string | null;
   stem?: string | null;
   /** Proficiency levels this goal is planned for (I Will). */
-  levels?: ProficiencyLevel[];
+  levels?: SavedProficiencyLevel[];
+  /** New standard references and proficiency tags are versioned; old saved goals are not remapped. */
+  elpsBand?: PldBand;
+  elpsVersion?: "2024";
 }
 export interface ICanConfig {
   heading: string;
@@ -33,18 +36,19 @@ export interface ICanConfig {
   grade: string;
   subject: TeksSubject;
   /** I Will widget: last ELPS domain searched. */
-  elpsDomain?: ElpsDomain | "all";
-  /** Which reading/writing descriptors to show: K–1 or 2–12. */
-  pldBand?: PldBand;
+  elpsDomain?: ElpsDomain | "all" | "strategies";
+  /** Grade band of the adopted 2024 ELPS. Old pldBand values are intentionally not reused. */
+  elpsBand?: PldBand;
 }
 
-const DOMAIN_KEY: Record<string, ElpsDomain> = { Listening: "listening", Speaking: "speaking", Reading: "reading", Writing: "writing", "Learning Strategies": "strategies" };
-const levelOrder = (ls: ProficiencyLevel[] = []) => LEVELS.filter((l) => ls.includes(l.value));
+const DOMAIN_KEY: Record<string, ElpsDomain | "strategies"> = { Listening: "listening", Speaking: "speaking", Reading: "reading", Writing: "writing", "Learning Strategies": "strategies" };
+const legacyElps = (it: ICanItem) => it.teksId?.startsWith("74.4:") || it.course === "ELPS" || (it.code?.startsWith("ELPS ") && !it.elpsBand) || (!it.elpsVersion && !!it.levels?.length);
+const levelOrder = (it: ICanItem) => (legacyElps(it) ? LEGACY_LEVELS : LEVELS).filter((l) => it.levels?.includes(l.value));
 
 type Kind = "ican" | "iwill";
 const KIND = {
   ican: { prefix: "I can", heading: "Today I can…", emptyTitle: "Add today’s objectives", emptyText: "Type your own, or search the TEKS by grade, subject and keyword.", find: "Find TEKS", codeLabel: (it: ICanItem) => `TEKS ${it.code}${it.course ? ` · ${it.course}` : ""}` },
-  iwill: { prefix: "I will", heading: "Today I will…", emptyTitle: "Add today’s language goals", emptyText: "Type your own, or search the ELPS by language domain and keyword.", find: "Find ELPS", codeLabel: (it: ICanItem) => `${it.code}${it.domain ? ` · ${it.domain}` : ""}` },
+  iwill: { prefix: "I will", heading: "Today I will…", emptyTitle: "Add today’s language goals", emptyText: "Type your own, or search the ELPS by language domain and keyword.", find: "Find ELPS", codeLabel: (it: ICanItem) => `${it.code}${it.elpsBand ? ` · ${bandLabel(it.elpsBand)}` : legacyElps(it) ? " · 2007 ELPS (legacy)" : ""}${it.domain ? ` · ${it.domain}` : ""}` },
 } as const;
 
 function useKind(id: string): Kind {
@@ -136,8 +140,8 @@ function Body({ id, view }: WidgetProps) {
                     </p>
                   )}
                   {kind === "iwill" && (it.levels?.length ?? 0) > 0 && (
-                    <button type="button" onClick={() => setLevelFor(it.id)} className="mt-1 flex flex-wrap gap-1" aria-label={`Proficiency levels: ${levelOrder(it.levels).map((l) => l.label).join(", ")}. Show supports`} data-testid="iwill-levels">
-                      {levelOrder(it.levels).map((l) => (
+                    <button type="button" onClick={() => setLevelFor(it.id)} className="mt-1 flex flex-wrap gap-1" aria-label={`Proficiency levels: ${levelOrder(it).map((l) => l.label).join(", ")}. Show supports`} data-testid="iwill-levels">
+                      {levelOrder(it).map((l) => (
                         <span key={l.value} className="rounded-full px-2 py-0.5 text-[11px] font-black text-white" style={{ background: l.color }}>{l.label}</span>
                       ))}
                     </button>
@@ -163,7 +167,7 @@ function Body({ id, view }: WidgetProps) {
                       size="md"
                       label={it.stem ? `Edit sentence stem: ${it.text}` : `Add sentence stem: ${it.text}`}
                       onClick={async () => {
-                        const lv = levelOrder(it.levels)[0]?.value;
+                        const lv = !legacyElps(it) ? LEVELS.find((l) => it.levels?.includes(l.value))?.value : undefined;
                         const idea = lv ? LEVEL_STEMS[lv][0] : STEM_IDEAS[DOMAIN_KEY[it.domain ?? ""] ?? "speaking"][0];
                         const v = await prompt("Sentence stem", `Students can use this frame (e.g. “${idea}”). Leave blank to remove.`, it.stem ?? idea, "Save stem");
                         if (v !== null) set({ items: items.map((x) => (x.id === it.id ? { ...x, stem: v.trim() || null } : x)) });
@@ -224,7 +228,7 @@ function TypeDialog({ id, style, onClose }: { id: string; style: React.CSSProper
       footer={
         <>
           <Button variant="outline" onClick={onClose}>Cancel</Button>
-          <Button variant="primary" disabled={!lines.length} onClick={() => { set({ items: [...(c.items ?? []), ...lines.map((text) => ({ id: uid("ic"), text: text.slice(0, 400) }))] }); onClose(); }}>
+          <Button variant="primary" disabled={!lines.length} onClick={() => { set({ items: [...(c.items ?? []), ...lines.map((text) => ({ id: uid("ic"), text: text.slice(0, 400), ...(K.prefix === "I will" ? { elpsVersion: "2024" as const } : {}) }))] }); onClose(); }}>
             Add {lines.length || ""}
           </Button>
         </>
@@ -378,10 +382,18 @@ function LevelDialog({ id, itemId, style, onClose }: { id: string; itemId: strin
   const items = c.items ?? [];
   const it = items.find((x) => x.id === itemId)!;
   const levels = it.levels ?? [];
-  const band: PldBand = c.pldBand ?? "2-12";
+  const band = it.elpsBand ?? elpsBand(c.elpsBand, c.grade);
   const domain = DOMAIN_KEY[it.domain ?? ""] ?? null;
   const update = (patch: Partial<ICanItem>) => set({ items: items.map((x) => (x.id === itemId ? { ...x, ...patch } : x)) });
-  const toggle = (l: ProficiencyLevel) => update({ levels: levels.includes(l) ? levels.filter((x) => x !== l) : [...levels, l] });
+  const toggle = (l: ProficiencyLevel) => update({ elpsVersion: "2024", levels: levels.includes(l) ? levels.filter((x) => x !== l) : [...levels, l] });
+
+  if (legacyElps(it)) return (
+    <Modal open onClose={onClose} wide title="Legacy proficiency levels" panelStyle={style} footer={<Button variant="primary" onClick={onClose}>Done</Button>}>
+      <p className="rounded-xl bg-soft px-3 py-2 text-sm font-bold">{it.text}</p>
+      <p className="mt-3 text-sm">This saved goal or its proficiency tags use the earlier 2007 ELPS. Your original wording and tags are preserved, not mapped to the adopted 2024 standards. Add a current goal using Find ELPS to plan with the new levels.</p>
+      <p className="mt-2 text-sm font-bold">{levelOrder(it).map((l) => l.label).join(", ") || "No saved levels"}</p>
+    </Modal>
+  );
 
   return (
     <Modal open onClose={onClose} wide title="Proficiency levels & supports" panelStyle={style} footer={<Button variant="primary" onClick={onClose}>Done</Button>}>
@@ -400,27 +412,30 @@ function LevelDialog({ id, itemId, style, onClose }: { id: string; itemId: strin
             })}
           </div>
         </div>
-        {(domain === "reading" || domain === "writing") && (
-          <Field label="Grade band for reading & writing descriptors">
-            <Segmented label="Grade band" value={band} onChange={(pldBand) => set({ pldBand })} options={[{ value: "K-1", label: "K–1" }, { value: "2-12", label: "Grades 2–12" }]} />
+        {it.elpsBand ? <p className="text-xs font-bold text-ink-soft">ELPS grade band: {bandLabel(band)}</p> : (
+          <Field label="Grade band for proficiency descriptors">
+            <Segmented label="Grade band" value={band} onChange={(elpsBand) => set({ elpsBand })} options={ELPS_BANDS} />
           </Field>
         )}
+        <p className="text-xs text-ink-soft">2024 ELPS instructional levels (2026–27). TELPAS assessment uses the earlier four levels during the 2026–27 and 2027–28 transition.</p>
         {levels.length === 0 && <p className="text-sm text-ink-soft">Choose one or more levels to see what students at that level can do and supports that help.</p>}
-        {levelOrder(levels).map((l) => {
+        {LEVELS.filter((l) => levels.includes(l.value)).map((l) => {
           const pld = data && domain && domain !== "strategies" ? findPld(data.plds, domain, l.value, band) : null;
+          const general = data?.levels.find((p) => p.level === l.value);
           return (
             <section key={l.value} className="space-y-2 rounded-2xl border-2 p-3" style={{ borderColor: l.color }} data-testid={`level-${l.value}`}>
               <h3 className="font-black" style={{ color: l.color }}>{l.label}{it.domain ? ` · ${it.domain}` : ""}</h3>
               {pld ? (
                 <div className="text-sm">
-                  <p className="font-semibold">{pld.summary} These students:</p>
+                  <p className="font-semibold">{pld.summary}</p>
+                  <p className="mt-2 text-xs font-bold">Selected official general descriptors</p>
                   <ul className="mt-1 list-disc space-y-0.5 pl-5">
                     {pld.bullets.map((b, i) => <li key={i}>{b}</li>)}
                   </ul>
-                  <p className="mt-1 text-[11px] text-ink-soft">Official descriptor · {pld.cite}</p>
+                  <p className="mt-1 text-[11px] text-ink-soft">{pld.cite} · <a className="underline" href={pld.url} target="_blank" rel="noreferrer">Full official descriptors</a></p>
                 </div>
-              ) : domain === "strategies" ? (
-                <p className="text-sm text-ink-soft">The ELPS define proficiency descriptors for listening, speaking, reading and writing; learning strategies apply across all four.</p>
+              ) : general ? (
+                <div className="text-sm"><p>{general.summary}</p><p className="mt-1 text-[11px] text-ink-soft">{general.cite} · <a className="underline" href={data?.figureUrls[band]} target="_blank" rel="noreferrer">Full official descriptors</a></p></div>
               ) : !data ? (
                 <p className="animate-pulse text-sm text-ink-soft">Loading descriptors…</p>
               ) : null}
@@ -456,13 +471,14 @@ function ElpsSearchDialog({ id, style, onClose }: { id: string; style: React.CSS
   const [picked, setPicked] = useState<Record<string, ElpsItem>>({});
   const [logIt, setLogIt] = useState(true);
   const [date, setDate] = useState(localDateKey());
-  const domain = c.elpsDomain ?? "all";
+  const band = elpsBand(c.elpsBand, c.grade);
+  const domain = c.elpsDomain === "strategies" ? "all" : c.elpsDomain ?? "all";
   useEffect(() => {
     loadElps().then(setData).catch(() => setError("The ELPS list couldn’t load. Check your connection and try again."));
   }, []);
-  const results = useMemo(() => (data ? searchElps(data.items, domain, query) : []), [data, domain, query]);
+  const results = useMemo(() => (data ? searchElps(data.items, domain, query, band) : []), [data, domain, query, band]);
   const pickedList = Object.values(picked);
-  const toItem = (e: ElpsItem): ICanItem => ({ id: uid("iw"), text: e.iwill, code: e.code, teksId: e.id, subject: "elps", course: "ELPS", domain: e.domainLabel, stem: null });
+  const toItem = (e: ElpsItem): ICanItem => ({ id: uid("iw"), text: e.iwill, code: e.code, teksId: e.id, subject: "elps", course: `ELPS ${bandLabel(e.band)}`, domain: e.domainLabel, stem: null, elpsBand: e.band, elpsVersion: "2024" });
 
   const addSelected = () => {
     const st = useSidekick.getState();
@@ -496,7 +512,10 @@ function ElpsSearchDialog({ id, style, onClose }: { id: string; style: React.CSS
       }
     >
       <div className="space-y-3">
-        <p className="text-sm text-ink-soft">English Language Proficiency Standards apply in every grade and subject. Pair an “I will” language goal with your “I can” content objective.</p>
+        <p className="text-sm text-ink-soft">ELPS adopted 2024, implemented 2026–27. Select the grade band and language domain for your language goal.</p>
+        <Field label="ELPS grade band">
+          <Segmented label="ELPS grade band" value={band} onChange={(elpsBand) => { set({ elpsBand }); setPicked({}); }} options={ELPS_BANDS} />
+        </Field>
         <div className="flex flex-wrap gap-1.5" role="radiogroup" aria-label="Language domain">
           {ELPS_DOMAINS.map((d) => (
             <button key={d.value} type="button" role="radio" aria-checked={domain === d.value} onClick={() => set({ elpsDomain: d.value })} className={cx("min-h-9 rounded-full px-3 text-sm font-bold", domain === d.value ? "bg-accent text-on-accent" : "bg-black/5 dark:bg-white/10")}>
@@ -506,7 +525,7 @@ function ElpsSearchDialog({ id, style, onClose }: { id: string; style: React.CSS
         </div>
         <label className="relative block">
           <Search size={18} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-soft" />
-          <input data-autofocus className={cx(inputCls, "pl-10")} value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Type a word like vocabulary, retell, or a code like 3E" aria-label="Search ELPS" />
+          <input data-autofocus className={cx(inputCls, "pl-10")} value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Type a word like vocabulary, retell, or a code like 1.A" aria-label="Search ELPS" />
         </label>
         {error && <p role="alert" className="text-sm font-semibold text-[#d93036]">{error}</p>}
         {!data && !error && <p className="animate-pulse text-sm text-ink-soft" role="status">Loading ELPS…</p>}
@@ -531,8 +550,9 @@ function ElpsSearchDialog({ id, style, onClose }: { id: string; style: React.CSS
                         {on && <Check size={16} strokeWidth={3} />}
                       </span>
                       <span className="min-w-0">
-                        <span className="block text-xs font-black text-ink-soft">{it.code} · {it.domainLabel}</span>
+                        <span className="block text-xs font-black text-ink-soft">{it.code} · {bandLabel(it.band)} · {it.domainLabel}</span>
                         <span className="block text-sm font-semibold leading-snug">{highlight(it.iwill, query)}</span>
+                        <span className="block text-[11px] text-ink-soft">{it.cite} · Official wording: {it.text}</span>
                       </span>
                     </button>
                   </li>
@@ -540,7 +560,7 @@ function ElpsSearchDialog({ id, style, onClose }: { id: string; style: React.CSS
               })}
               {results.length === 0 && <li className="py-4 text-center text-sm text-ink-soft">No ELPS match “{query}”. Try a shorter word or “All”.</li>}
             </ul>
-            <p className="text-[11px] text-ink-soft">Source: {data.source}. Retrieved {data.retrieved}. “I will” wording is generated from each student expectation.</p>
+            <p className="text-[11px] text-ink-soft">Source: <a className="underline" href={data.sourceUrl} target="_blank" rel="noreferrer">{data.source}</a>. Verified {data.retrieved}. “I will” wording is adapted from the official expectation.</p>
           </>
         )}
       </div>
@@ -581,10 +601,11 @@ function TrackerDialog({ style, onClose }: { style: React.CSSProperties; onClose
   const byDate = rows.reduce<Record<string, TaughtEntry[]>>((acc, t) => ((acc[t.date] ??= []).push(t), acc), {});
   const coursesTaught = Array.from(new Set(taught.filter((t) => t.course && t.subject).map((t) => `${t.subject}|${t.course}`))).map((k) => ({ subject: k.split("|")[0], course: k.split("|")[1] }));
 
-  const cov = coverage && (coverage.subject === "elps" ? elps : data) ? (() => {
+  const legacyCoverage = coverage?.subject === "elps" && coverage.course === "ELPS";
+  const cov = coverage && !legacyCoverage && (coverage.subject === "elps" ? elps : data) ? (() => {
     const all: { id: string; code: string; ican: string }[] =
       coverage.subject === "elps"
-        ? elps!.items.map((e) => ({ id: e.id, code: e.code, ican: e.iwill }))
+        ? elps!.items.filter((e) => `ELPS ${bandLabel(e.band)}` === coverage.course).map((e) => ({ id: e.id, code: e.code, ican: e.iwill }))
         : data!.items.filter((i) => i.subject === coverage.subject && i.course === coverage.course);
     const done = new Set(taught.filter((t) => !classFilter || t.classId === classFilter).map((t) => t.teksId));
     return { all, done: all.filter((i) => done.has(i.id)), todo: all.filter((i) => !done.has(i.id)) };
@@ -617,10 +638,11 @@ function TrackerDialog({ style, onClose }: { style: React.CSSProperties; onClose
             <div className="flex flex-wrap gap-1.5">
               {coursesTaught.map((x) => {
                 const on = coverage?.course === x.course && coverage?.subject === x.subject;
-                const label = x.subject === "elps" ? "ELPS (all grades)" : `${x.course} ${({ ela: "ELAR", math: "Math", science: "Science", social: "Social Studies" } as Record<string, string>)[x.subject] ?? ""}`;
+                const label = x.subject === "elps" ? (x.course === "ELPS" ? "ELPS (2007 history)" : x.course) : `${x.course} ${({ ela: "ELAR", math: "Math", science: "Science", social: "Social Studies" } as Record<string, string>)[x.subject] ?? ""}`;
                 return <button key={`${x.subject}|${x.course}`} type="button" aria-pressed={on} onClick={() => setCoverage(on ? null : x)} className={cx("min-h-9 rounded-full px-3 text-xs font-bold", on ? "bg-accent text-on-accent" : "bg-black/5 dark:bg-white/10")}>{label}</button>;
               })}
             </div>
+            {legacyCoverage && <p className="mt-3 text-sm text-ink-soft">Original 2007 ELPS history is preserved. It is not counted toward the 2024 standards because the codes and expectations changed.</p>}
             {cov && (
               <div className="mt-3 space-y-2">
                 <p className="text-sm font-bold" data-testid="teks-coverage">{cov.done.length} of {cov.all.length} {coverage?.subject === "elps" ? "ELPS" : "TEKS"} taught</p>
@@ -647,7 +669,7 @@ function TrackerDialog({ style, onClose }: { style: React.CSSProperties; onClose
                   {list.map((t) => (
                     <li key={t.id} className="flex items-start gap-2 rounded-xl bg-black/5 px-2 py-1.5 text-sm dark:bg-white/10">
                       <span className="w-16 shrink-0 font-black">{t.code ?? "—"}</span>
-                      <span className="min-w-0 flex-1">{t.text}{t.className ? <span className="text-ink-soft"> · {t.className}</span> : null}</span>
+                      <span className="min-w-0 flex-1">{t.text}{t.subject === "elps" && t.course ? <span className="text-ink-soft"> · {t.course === "ELPS" ? "2007 ELPS (legacy)" : t.course}</span> : null}{t.className ? <span className="text-ink-soft"> · {t.className}</span> : null}</span>
                       <IconButton size="sm" label={`Remove ${t.code ?? "entry"} from ${d}`} onClick={() => st().removeTaught(t.id)}><X size={14} /></IconButton>
                     </li>
                   ))}
